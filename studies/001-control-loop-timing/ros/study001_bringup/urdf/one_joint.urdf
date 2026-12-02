@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!-- Study 001: one revolute joint, no physical mechanism.
+     The launch file fills @HARDWARE_PLUGIN@ (mock_components/GenericSystem or
+     timing_probe_hardware/TimingProbeSystem) and @HARDWARE_PARAMS@ (probe parameters). -->
+<robot name="one_joint">
+  <link name="base_link"/>
+  <link name="link1"/>
+  <joint name="joint1" type="revolute">
+    <parent link="base_link"/>
+    <child link="link1"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-3.14" upper="3.14" effort="10" velocity="1"/>
+  </joint>
+
+  <ros2_control name="OneJoint" type="system">
+    <hardware>
+      <plugin>@HARDWARE_PLUGIN@</plugin>
+      @HARDWARE_PARAMS@
+    </hardware>
+    <joint name="joint1">
+      <command_interface name="position"/>
+      <state_interface name="position">
+        <param name="initial_value">0.0</param>
+      </state_interface>
+    </joint>
+  </ros2_control>
+</robot>

@@ -1,0 +1,7 @@
+<library path="timing_probe_hardware">
+  <class name="timing_probe_hardware/TimingProbeSystem"
+         type="timing_probe_hardware::TimingProbeSystem"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>Study 001 timing probe: mirrors command to state, records read/write timestamps, optional busy-wait delay.</description>
+  </class>
+</library>

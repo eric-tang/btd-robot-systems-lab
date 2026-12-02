@@ -1,0 +1,197 @@
+          <idle>-0     [004] 139171.994402992: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139171.994407592: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139171.994432718: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+     kworker/4:1-55151 [004] 139171.995023447: workqueue_execute_start: work struct 0x0000000000000001: function output_poll_execute
+     kworker/4:1-55151 [004] 139171.995025148: funcgraph_entry:                   |  output_poll_execute() {
+     kworker/4:1-55151 [004] 139171.995034195: funcgraph_entry:                   |    drm_helper_probe_detect_ctx() {
+     kworker/4:1-55151 [004] 139171.995038857: funcgraph_entry:                   |        intel_hdmi_detect() {
+     kworker/4:1-55151 [004] 139171.995043877: funcgraph_entry:                   |          intel_display_power_get() {
+     kworker/4:1-55151 [004] 139171.995047612: funcgraph_entry:                   |                    rpm_resume() {
+     kworker/4:1-55151 [004] 139171.995053064: funcgraph_entry:                   |                          pci_pm_runtime_resume() {
+          <idle>-0     [004] 139171.995400238: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139171.995402340: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139171.995419440: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139171.996403102: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139171.996407722: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139171.996439564: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139171.997403959: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139171.997408433: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139171.997434621: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139171.998402852: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139171.998407359: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139171.998433692: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139171.999403147: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139171.999407615: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139171.999437722: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.000403685: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.000408145: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.000432816: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.001403093: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.001407578: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.001432581: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.002403075: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.002407695: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.002435748: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.003403695: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.003408212: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.003433520: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.004402837: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.004407266: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.004433675: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.005403083: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.005407519: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.005432097: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.006403008: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.006407438: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.006432549: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+     kworker/4:1-55151 [004] 139172.007237974: funcgraph_entry:                   |                            intel_runtime_resume() {
+     kworker/4:1-55151 [004] 139172.007244467: funcgraph_entry:                   |                              intel_display_power_resume() {
+     kworker/4:1-55151 [004] 139172.007280616: funcgraph_entry:                   |                                icl_display_core_init() {
+     kworker/4:1-55151 [004] 139172.007407531: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+     kworker/4:1-55151 [004] 139172.007420704: sched_switch:         kworker/4:1:55151 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.007438800: sched_switch:         ros2_control_no:61530 [49] S ==> kworker/4:1:55151 [120]
+          <idle>-0     [004] 139172.008403617: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.008408338: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.008434702: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.009402969: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.009407508: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.009440472: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.010403891: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.010408505: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.010435575: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.011403071: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.011407616: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.011433878: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.012403072: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.012407461: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.012432634: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.013403180: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.013407579: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.013436053: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.014403568: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.014407982: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.014433296: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.015403078: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.015407549: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.015434741: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.016403102: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.016407560: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.016434274: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.017403102: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.017408301: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.017433558: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+          <idle>-0     [004] 139172.018403184: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.018407803: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.018433104: sched_switch:         ros2_control_no:61530 [49] S ==> swapper/4:0 [120]
+     kworker/4:1-55151 [004] 139172.019122713: funcgraph_entry:                   |                                  intel_dmc_load_program() {
+     kworker/4:1-55151 [004] 139172.019127926: funcgraph_entry:                   |                                    dmc_load_program() {
+     kworker/4:1-55151 [004] 139172.019406547: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+     kworker/4:1-55151 [004] 139172.023075593: sched_switch:         kworker/4:1:55151 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.023155424: sched_switch:         ros2_control_no:61530 [49] S ==> kworker/4:1:55151 [120]
+     kworker/4:1-55151 [004] 139172.023168417: funcgraph_exit:       # 4040.576 us |                                    }  /* dmc_load_program */
+     kworker/4:1-55151 [004] 139172.023185633: funcgraph_entry:                   |                                    dmc_load_program() {
+     kworker/4:1-55151 [004] 139172.023406717: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+     kworker/4:1-55151 [004] 139172.024978137: sched_switch:         kworker/4:1:55151 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.024995892: sched_switch:         ros2_control_no:61530 [49] S ==> kworker/4:1:55151 [120]
+     kworker/4:1-55151 [004] 139172.025041094: funcgraph_exit:       # 1855.495 us |                                    }  /* dmc_load_program */
+     kworker/4:1-55151 [004] 139172.025068902: funcgraph_entry:                   |                                    dmc_load_program() {
+     kworker/4:1-55151 [004] 139172.025406408: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+     kworker/4:1-55151 [004] 139172.027080334: sched_switch:         kworker/4:1:55151 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.027095410: sched_switch:         ros2_control_no:61530 [49] S ==> kworker/4:1:55151 [120]
+     kworker/4:1-55151 [004] 139172.027114537: funcgraph_exit:       # 2045.677 us |                                    }  /* dmc_load_program */
+     kworker/4:1-55151 [004] 139172.027144302: funcgraph_entry:                   |                                    dmc_load_program() {
+     kworker/4:1-55151 [004] 139172.027406715: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+     kworker/4:1-55151 [004] 139172.027556813: sched_switch:         kworker/4:1:55151 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.027571042: sched_switch:         ros2_control_no:61530 [49] S ==> kworker/4:1:55151 [120]
+     kworker/4:1-55151 [004] 139172.027582536: funcgraph_exit:       ! 438.242 us |                                    }  /* dmc_load_program */
+     kworker/4:1-55151 [004] 139172.027608590: funcgraph_entry:                   |                                    dmc_load_program() {
+     kworker/4:1-55151 [004] 139172.028045067: funcgraph_exit:       ! 436.482 us |                                    }  /* dmc_load_program */
+     kworker/4:1-55151 [004] 139172.028078506: funcgraph_exit:       # 8955.988 us |                                  }  /* intel_dmc_load_program */
+     kworker/4:1-55151 [004] 139172.028078973: funcgraph_exit:       # 20798.811 us |                                }  /* icl_display_core_init */
+     kworker/4:1-55151 [004] 139172.028152683: funcgraph_exit:       # 20908.673 us |                              }  /* intel_display_power_resume */
+     kworker/4:1-55151 [004] 139172.028415666: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+     kworker/4:1-55151 [004] 139172.028428691: sched_switch:         kworker/4:1:55151 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.028443605: sched_switch:         ros2_control_no:61530 [49] S ==> kworker/4:1:55151 [120]
+          <idle>-0     [004] 139172.029399461: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.029401330: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.029416093: sched_switch:         ros2_control_no:61530 [49] S ==> kworker/4:1:55151 [120]
+     kworker/4:1-55151 [004] 139172.030407179: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+     kworker/4:1-55151 [004] 139172.030422684: sched_switch:         kworker/4:1:55151 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.030439531: sched_switch:         ros2_control_no:61530 [49] S ==> kworker/4:1:55151 [120]
+     kworker/4:1-55151 [004] 139172.031070122: funcgraph_exit:       # 23832.671 us |                            }  /* intel_runtime_resume */
+     kworker/4:1-55151 [004] 139172.031070273: funcgraph_exit:       # 36017.994 us |                          }  /* pci_pm_runtime_resume */
+     kworker/4:1-55151 [004] 139172.031076055: funcgraph_exit:       # 36029.234 us |                    }  /* rpm_resume */
+     kworker/4:1-55151 [004] 139172.031079812: funcgraph_exit:       # 36036.730 us |          }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.031082861: funcgraph_entry:                   |              intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.031085986: funcgraph_exit:         3.119 us   |              }  /* intel_display_power_get */
+     kworker/4:0-61265 [004] 139172.031171927: workqueue_execute_start: work struct 0x0000000000000002: function i915_hpd_poll_init_work
+     kworker/4:1-55151 [004] 139172.031423512: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+     kworker/4:1-55151 [004] 139172.031436266: sched_switch:         kworker/4:1:55151 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.031452920: sched_switch:         ros2_control_no:61530 [49] S ==> kworker/4:1:55151 [120]
+          <idle>-0     [004] 139172.032401673: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.032404933: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.032419577: sched_switch:         ros2_control_no:61530 [49] S ==> kworker/4:1:55151 [120]
+     kworker/4:1-55151 [004] 139172.033426060: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+     kworker/4:1-55151 [004] 139172.033438914: sched_switch:         kworker/4:1:55151 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.033453414: sched_switch:         ros2_control_no:61530 [49] S ==> kworker/4:1:55151 [120]
+     kworker/4:1-55151 [004] 139172.034423012: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+     kworker/4:1-55151 [004] 139172.034435848: sched_switch:         kworker/4:1:55151 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.034451107: sched_switch:         ros2_control_no:61530 [49] S ==> kworker/4:1:55151 [120]
+     kworker/4:1-55151 [004] 139172.035170871: funcgraph_exit:       # 40132.960 us |        }  /* intel_hdmi_detect */
+     kworker/4:1-55151 [004] 139172.035172186: funcgraph_exit:       # 40138.948 us |    }  /* drm_helper_probe_detect_ctx */
+     kworker/4:1-55151 [004] 139172.035174241: funcgraph_entry:                   |    drm_helper_probe_detect_ctx() {
+     kworker/4:1-55151 [004] 139172.035186236: funcgraph_entry:                   |                      intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035191825: funcgraph_exit:         5.587 us   |                      }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035256532: funcgraph_entry:                   |                        intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035259994: funcgraph_exit:         3.456 us   |                        }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035307505: funcgraph_entry:                   |                      intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035310279: funcgraph_exit:         2.764 us   |                      }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035314678: funcgraph_entry:                   |              intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035320119: funcgraph_exit:         5.431 us   |              }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035322189: funcgraph_entry:                   |                    intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035324962: funcgraph_exit:         2.770 us   |                    }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035389427: funcgraph_exit:       ! 215.183 us |    }  /* drm_helper_probe_detect_ctx */
+     kworker/4:1-55151 [004] 139172.035391334: funcgraph_entry:                   |    drm_helper_probe_detect_ctx() {
+     kworker/4:1-55151 [004] 139172.035406641: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+     kworker/4:1-55151 [004] 139172.035419640: sched_switch:         kworker/4:1:55151 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.035435793: sched_switch:         ros2_control_no:61530 [49] S ==> kworker/4:1:55151 [120]
+     kworker/4:1-55151 [004] 139172.035439792: funcgraph_entry:                   |                      intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035445426: funcgraph_exit:         5.625 us   |                      }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035506880: funcgraph_entry:                   |                        intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035509968: funcgraph_exit:         3.085 us   |                        }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035556394: funcgraph_entry:                   |                      intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035559142: funcgraph_exit:         2.744 us   |                      }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035563627: funcgraph_entry:                   |              intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035568829: funcgraph_exit:         5.197 us   |              }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035570572: funcgraph_entry:                   |                    intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035573325: funcgraph_exit:         2.745 us   |                    }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035635388: funcgraph_exit:       ! 244.055 us |    }  /* drm_helper_probe_detect_ctx */
+     kworker/4:1-55151 [004] 139172.035636750: funcgraph_entry:                   |    drm_helper_probe_detect_ctx() {
+     kworker/4:1-55151 [004] 139172.035645159: funcgraph_entry:                   |                      intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035650285: funcgraph_exit:         5.116 us   |                      }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035708997: funcgraph_entry:                   |                        intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035712057: funcgraph_exit:         3.056 us   |                        }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035747026: funcgraph_entry:                   |                      intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035750324: funcgraph_exit:         3.296 us   |                      }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035754570: funcgraph_entry:                   |              intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035760052: funcgraph_exit:         5.478 us   |              }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035761781: funcgraph_entry:                   |                    intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035764520: funcgraph_exit:         2.728 us   |                    }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035825566: funcgraph_exit:       ! 188.811 us |    }  /* drm_helper_probe_detect_ctx */
+     kworker/4:1-55151 [004] 139172.035826841: funcgraph_entry:                   |    drm_helper_probe_detect_ctx() {
+     kworker/4:1-55151 [004] 139172.035835043: funcgraph_entry:                   |                      intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035840173: funcgraph_exit:         5.129 us   |                      }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035894261: funcgraph_entry:                   |                        intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035897005: funcgraph_exit:         2.738 us   |                        }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035932126: funcgraph_entry:                   |                      intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035934862: funcgraph_exit:         2.729 us   |                      }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035939641: funcgraph_entry:                   |              intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035944734: funcgraph_exit:         5.086 us   |              }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.035946459: funcgraph_entry:                   |                    intel_display_power_get() {
+     kworker/4:1-55151 [004] 139172.035949756: funcgraph_exit:         3.292 us   |                    }  /* intel_display_power_get */
+     kworker/4:1-55151 [004] 139172.036056996: funcgraph_exit:       ! 230.148 us |    }  /* drm_helper_probe_detect_ctx */
+     kworker/4:1-55151 [004] 139172.036073490: funcgraph_exit:       # 41049.926 us |  }  /* output_poll_execute */
+     kworker/4:1-55151 [004] 139172.036073725: workqueue_execute_end: work struct 0x0000000000000001: function output_poll_execute
+          <idle>-0     [004] 139172.036399953: sched_wakeup:         ros2_control_no:61530 [49] CPU:004
+          <idle>-0     [004] 139172.036403099: sched_switch:         swapper/4:0 [120] R ==> ros2_control_no:61530 [49]
+ ros2_control_no-61530 [004] 139172.036418478: sched_switch:         ros2_control_no:61530 [49] S ==> kworker/4:0:61265 [120]

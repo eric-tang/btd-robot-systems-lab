@@ -1,0 +1,845 @@
+{
+ "label": "independently measured",
+ "cases": [
+  {
+   "case": "e00",
+   "runs": 5,
+   "usable_runs": 5,
+   "unusable": [],
+   "cycles_per_second_hz": {
+    "median": 999.9999972211822,
+    "min": 999.9966716170272,
+    "max": 1000.0000013211798
+   },
+   "v3_read_periodicity_average_hz": {
+    "median": 1000.0045210611734,
+    "min": 1000.0025378223112,
+    "max": 1000.0099805557309
+   },
+   "read_p50_us": {
+    "median": 300.18,
+    "min": 300.157,
+    "max": 300.458
+   },
+   "wakeup_latency_p50_us": {
+    "median": 53.627,
+    "min": 52.22,
+    "max": 53.74
+   },
+   "scheduling_delay_p99_9_us": {
+    "median": 6.031,
+    "min": 3.825,
+    "max": 6.339
+   },
+   "release_lag_p50_us": {
+    "median": 55.743,
+    "min": 53.029,
+    "max": 55.833
+   },
+   "release_lag_p99_9_us": {
+    "median": 66.518,
+    "min": 61.391,
+    "max": 68.933
+   },
+   "response_p50_us": {
+    "median": 361.968,
+    "min": 360.107,
+    "max": 362.284
+   },
+   "response_p99_9_us": {
+    "median": 383.987,
+    "min": 377.832,
+    "max": 397.186
+   },
+   "miss_fraction_known": {
+    "median": 0.0,
+    "min": 0.0,
+    "max": 1.6666694444490742e-06
+   },
+   "performance_core_share": {
+    "median": 0.9204447506181714,
+    "min": 0.04232282154362237,
+    "max": 0.9997254507184039
+   },
+   "scheduling_delay_max_us_per_run": [
+    14.046,
+    130.221,
+    16.801,
+    45.536,
+    57.677
+   ],
+   "release_lag_max_us_per_run": [
+    180.485,
+    301.538,
+    159.415,
+    846.754,
+    180.486
+   ],
+   "response_max_us_per_run": [
+    629.287,
+    1253.903,
+    507.411,
+    1168.669,
+    873.835
+   ],
+   "execution_max_us_per_run": [
+    545.148,
+    1195.059,
+    362.029,
+    425.448,
+    814.986
+   ],
+   "v1_cycles_total": 3004804,
+   "v2_sleeps_total": 3000005,
+   "outcomes_known_total": 3000002,
+   "misses_total": 2,
+   "miss_unknown_total": 3,
+   "dropped_releases_total": 2,
+   "waits_over_500us_total": 0,
+   "wait_episodes_total": 0,
+   "displaced_total": 0,
+   "runs_with_misses": 2
+  },
+  {
+   "case": "e01",
+   "runs": 5,
+   "usable_runs": 5,
+   "unusable": [],
+   "cycles_per_second_hz": {
+    "median": 1000.0000033281415,
+    "min": 999.9983381262964,
+    "max": 1000.0000110967254
+   },
+   "v3_read_periodicity_average_hz": {
+    "median": 1000.0215631434781,
+    "min": 1000.0038886561374,
+    "max": 1000.0249200960042
+   },
+   "read_p50_us": {
+    "median": 0.525,
+    "min": 0.478,
+    "max": 0.596
+   },
+   "wakeup_latency_p50_us": {
+    "median": 52.431,
+    "min": 52.286,
+    "max": 52.485
+   },
+   "scheduling_delay_p99_9_us": {
+    "median": 5.445,
+    "min": 3.663,
+    "max": 7.593
+   },
+   "release_lag_p50_us": {
+    "median": 53.221,
+    "min": 53.094,
+    "max": 53.313
+   },
+   "release_lag_p99_9_us": {
+    "median": 67.419,
+    "min": 60.876,
+    "max": 67.757
+   },
+   "response_p50_us": {
+    "median": 60.412,
+    "min": 60.05,
+    "max": 61.195
+   },
+   "response_p99_9_us": {
+    "median": 97.173,
+    "min": 83.493,
+    "max": 108.219
+   },
+   "miss_fraction_known": {
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "performance_core_share": {
+    "median": 0.13519553630413836,
+    "min": 2.3298424527250003e-05,
+    "max": 0.621323761885269
+   },
+   "scheduling_delay_max_us_per_run": [
+    26.466,
+    65.731,
+    14.193,
+    82.543,
+    84.119
+   ],
+   "release_lag_max_us_per_run": [
+    380.386,
+    162.428,
+    160.42,
+    374.159,
+    468.41
+   ],
+   "response_max_us_per_run": [
+    415.428,
+    183.735,
+    218.191,
+    491.036,
+    862.385
+   ],
+   "execution_max_us_per_run": [
+    122.646,
+    59.476,
+    54.414,
+    398.441,
+    790.667
+   ],
+   "v1_cycles_total": 3004670,
+   "v2_sleeps_total": 3000007,
+   "outcomes_known_total": 3000002,
+   "misses_total": 0,
+   "miss_unknown_total": 5,
+   "dropped_releases_total": 0,
+   "waits_over_500us_total": 0,
+   "wait_episodes_total": 0,
+   "displaced_total": 0,
+   "runs_with_misses": 0
+  },
+  {
+   "case": "e02",
+   "runs": 5,
+   "usable_runs": 3,
+   "unusable": [
+    "e02-r1-20261127T104619",
+    "e02-r5-20261127T172833"
+   ],
+   "cycles_per_second_hz": {
+    "median": 973.1847750255789,
+    "min": 970.0167493584763,
+    "max": 981.2069930364707
+   },
+   "v3_read_periodicity_average_hz": {
+    "median": 1011.9263041353184,
+    "min": 1004.3441601999406,
+    "max": 1013.2570858783739
+   },
+   "read_p50_us": {
+    "median": 0.527,
+    "min": 0.427,
+    "max": 0.532
+   },
+   "wakeup_latency_p50_us": {
+    "median": 53.934,
+    "min": 52.438,
+    "max": 54.058
+   },
+   "scheduling_delay_p99_9_us": {
+    "median": 2672.11,
+    "min": 2605.07,
+    "max": 2730.082
+   },
+   "release_lag_p50_us": {
+    "median": 55.586,
+    "min": 53.659,
+    "max": 55.757
+   },
+   "release_lag_p99_9_us": {
+    "median": 2727.713,
+    "min": 2659.332,
+    "max": 2785.846
+   },
+   "response_p50_us": {
+    "median": 86.619,
+    "min": 75.882,
+    "max": 88.233
+   },
+   "response_p99_9_us": {
+    "median": 3751.33,
+    "min": 3667.043,
+    "max": 3810.367
+   },
+   "miss_fraction_known": {
+    "median": 0.01604453905130177,
+    "min": 0.011155163276122142,
+    "max": 0.017776426263136465
+   },
+   "performance_core_share": {
+    "median": 0.5975446150804,
+    "min": 0.5594125615130056,
+    "max": 0.764555297848874
+   },
+   "scheduling_delay_max_us_per_run": [
+    9059.328,
+    9107.307,
+    6390.462
+   ],
+   "release_lag_max_us_per_run": [
+    9121.623,
+    9172.512,
+    6442.523
+   ],
+   "response_max_us_per_run": [
+    9446.081,
+    9202.361,
+    14820.842
+   ],
+   "execution_max_us_per_run": [
+    4605.701,
+    3940.399,
+    14464.029
+   ],
+   "v1_cycles_total": 1760088,
+   "v2_sleeps_total": 1754700,
+   "outcomes_known_total": 1754696,
+   "misses_total": 26283,
+   "miss_unknown_total": 4,
+   "dropped_releases_total": 45308,
+   "waits_over_500us_total": 16063,
+   "wait_episodes_total": 11027,
+   "displaced_total": 1,
+   "runs_with_misses": 3
+  },
+  {
+   "case": "e03a",
+   "runs": 5,
+   "usable_runs": 5,
+   "unusable": [],
+   "cycles_per_second_hz": {
+    "median": 999.945089453022,
+    "min": 999.8419108215094,
+    "max": 999.9667259622184
+   },
+   "v3_read_periodicity_average_hz": {
+    "median": 1000.0127971045682,
+    "min": 999.9808878610054,
+    "max": 1000.0983836475882
+   },
+   "read_p50_us": {
+    "median": 0.647,
+    "min": 0.142,
+    "max": 0.698
+   },
+   "wakeup_latency_p50_us": {
+    "median": 2.098,
+    "min": 1.383,
+    "max": 3.672
+   },
+   "scheduling_delay_p99_9_us": {
+    "median": 4.981,
+    "min": 4.157,
+    "max": 6.03
+   },
+   "release_lag_p50_us": {
+    "median": 2.894,
+    "min": 1.936,
+    "max": 5.871
+   },
+   "release_lag_p99_9_us": {
+    "median": 13.67,
+    "min": 9.99,
+    "max": 15.841
+   },
+   "response_p50_us": {
+    "median": 10.684,
+    "min": 6.134,
+    "max": 20.6
+   },
+   "response_p99_9_us": {
+    "median": 36.714,
+    "min": 27.173,
+    "max": 38.843
+   },
+   "miss_fraction_known": {
+    "median": 4.000226679511839e-05,
+    "min": 1.666722224074136e-05,
+    "max": 9.501504404864103e-05
+   },
+   "performance_core_share": {
+    "median": 0.0,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "scheduling_delay_max_us_per_run": [
+    3645.773,
+    2924.013,
+    3091.976,
+    3618.475,
+    3799.046
+   ],
+   "release_lag_max_us_per_run": [
+    3655.235,
+    2933.437,
+    3111.933,
+    3627.937,
+    3819.106
+   ],
+   "response_max_us_per_run": [
+    3662.245,
+    2942.388,
+    3118.356,
+    3635.616,
+    3824.466
+   ],
+   "execution_max_us_per_run": [
+    53.959,
+    70.754,
+    50.041,
+    55.611,
+    42.796
+   ],
+   "v1_cycles_total": 3004561,
+   "v2_sleeps_total": 2999751,
+   "outcomes_known_total": 2999746,
+   "misses_total": 154,
+   "miss_unknown_total": 5,
+   "dropped_releases_total": 254,
+   "waits_over_500us_total": 162,
+   "wait_episodes_total": 54,
+   "displaced_total": 0,
+   "runs_with_misses": 5
+  },
+  {
+   "case": "e03b",
+   "runs": 5,
+   "usable_runs": 5,
+   "unusable": [],
+   "cycles_per_second_hz": {
+    "median": 999.9999855032434,
+    "min": 999.9866904805089,
+    "max": 1000.000002920133
+   },
+   "v3_read_periodicity_average_hz": {
+    "median": 1000.0042927553952,
+    "min": 1000.0031043939479,
+    "max": 1000.0292059129812
+   },
+   "read_p50_us": {
+    "median": 1.549,
+    "min": 0.324,
+    "max": 1.743
+   },
+   "wakeup_latency_p50_us": {
+    "median": 2.386,
+    "min": 1.641,
+    "max": 2.975
+   },
+   "scheduling_delay_p99_9_us": {
+    "median": 7.821,
+    "min": 6.9,
+    "max": 8.974
+   },
+   "release_lag_p50_us": {
+    "median": 4.345,
+    "min": 3.032,
+    "max": 5.505
+   },
+   "release_lag_p99_9_us": {
+    "median": 15.481,
+    "min": 13.419,
+    "max": 17.115
+   },
+   "response_p50_us": {
+    "median": 22.78,
+    "min": 12.447,
+    "max": 26.969
+   },
+   "response_p99_9_us": {
+    "median": 56.07,
+    "min": 40.333,
+    "max": 60.53
+   },
+   "miss_fraction_known": {
+    "median": 0.0,
+    "min": 0.0,
+    "max": 6.666722222685189e-06
+   },
+   "performance_core_share": {
+    "median": 0.0,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "scheduling_delay_max_us_per_run": [
+    3799.314,
+    21.961,
+    32.598,
+    27.9,
+    3799.538
+   ],
+   "release_lag_max_us_per_run": [
+    3809.898,
+    56.165,
+    63.777,
+    52.063,
+    3812.624
+   ],
+   "response_max_us_per_run": [
+    3818.493,
+    234.405,
+    303.185,
+    230.144,
+    3835.577
+   ],
+   "execution_max_us_per_run": [
+    170.156,
+    150.008,
+    191.016,
+    151.167,
+    117.255
+   ],
+   "v1_cycles_total": 3006123,
+   "v2_sleeps_total": 3000006,
+   "outcomes_known_total": 3000001,
+   "misses_total": 7,
+   "miss_unknown_total": 5,
+   "dropped_releases_total": 13,
+   "waits_over_500us_total": 9,
+   "wait_episodes_total": 3,
+   "displaced_total": 0,
+   "runs_with_misses": 2
+  },
+  {
+   "case": "e04d500",
+   "runs": 5,
+   "usable_runs": 5,
+   "unusable": [],
+   "cycles_per_second_hz": {
+    "median": 999.9900212317164,
+    "min": 999.901833167085,
+    "max": 1000.0000009817544
+   },
+   "v3_read_periodicity_average_hz": {
+    "median": 999.9997031051498,
+    "min": 999.9470397731066,
+    "max": 1000.0256379103887
+   },
+   "read_p50_us": {
+    "median": 500.163,
+    "min": 500.154,
+    "max": 500.166
+   },
+   "wakeup_latency_p50_us": {
+    "median": 53.518,
+    "min": 52.413,
+    "max": 53.627
+   },
+   "scheduling_delay_p99_9_us": {
+    "median": 4.887,
+    "min": 4.782,
+    "max": 6.068
+   },
+   "release_lag_p50_us": {
+    "median": 55.579,
+    "min": 53.264,
+    "max": 55.736
+   },
+   "release_lag_p99_9_us": {
+    "median": 63.244,
+    "min": 60.908,
+    "max": 68.72
+   },
+   "response_p50_us": {
+    "median": 561.78,
+    "min": 560.901,
+    "max": 562.04
+   },
+   "response_p99_9_us": {
+    "median": 587.651,
+    "min": 583.061,
+    "max": 589.97
+   },
+   "miss_fraction_known": {
+    "median": 6.666722222685189e-06,
+    "min": 0.0,
+    "max": 9.667601201449474e-05
+   },
+   "performance_core_share": {
+    "median": 0.9982928338957331,
+    "min": 0.6718510026174047,
+    "max": 0.9996721862514582
+   },
+   "scheduling_delay_max_us_per_run": [
+    42.345,
+    55.914,
+    58.681,
+    14.447,
+    14.219
+   ],
+   "release_lag_max_us_per_run": [
+    179.795,
+    196.763,
+    404.82,
+    270.948,
+    171.897
+   ],
+   "response_max_us_per_run": [
+    1076.717,
+    3511.179,
+    936.109,
+    801.57,
+    1020.266
+   ],
+   "execution_max_us_per_run": [
+    1017.747,
+    3453.248,
+    681.773,
+    633.478,
+    961.784
+   ],
+   "v1_cycles_total": 3004824,
+   "v2_sleeps_total": 2999893,
+   "outcomes_known_total": 2999891,
+   "misses_total": 110,
+   "miss_unknown_total": 2,
+   "dropped_releases_total": 112,
+   "waits_over_500us_total": 0,
+   "wait_episodes_total": 0,
+   "displaced_total": 0,
+   "runs_with_misses": 3
+  },
+  {
+   "case": "e04d900",
+   "runs": 5,
+   "usable_runs": 5,
+   "unusable": [],
+   "cycles_per_second_hz": {
+    "median": 999.6472786878686,
+    "min": 999.5657241592207,
+    "max": 999.7121486477307
+   },
+   "v3_read_periodicity_average_hz": {
+    "median": 999.8179555923472,
+    "min": 999.7694637733604,
+    "max": 999.8426141262327
+   },
+   "read_p50_us": {
+    "median": 900.168,
+    "min": 900.161,
+    "max": 900.172
+   },
+   "wakeup_latency_p50_us": {
+    "median": 51.125,
+    "min": 51.106,
+    "max": 51.135
+   },
+   "scheduling_delay_p99_9_us": {
+    "median": 2.199,
+    "min": 2.111,
+    "max": 2.601
+   },
+   "release_lag_p50_us": {
+    "median": 51.689,
+    "min": 51.665,
+    "max": 51.709
+   },
+   "release_lag_p99_9_us": {
+    "median": 57.086,
+    "min": 56.929,
+    "max": 58.441
+   },
+   "response_p50_us": {
+    "median": 956.316,
+    "min": 956.11,
+    "max": 956.683
+   },
+   "response_p99_9_us": {
+    "median": 973.314,
+    "min": 970.771,
+    "max": 976.36
+   },
+   "miss_fraction_known": {
+    "median": 0.00027842103595966065,
+    "min": 0.00024173475528940652,
+    "max": 0.00037849734885116886
+   },
+   "performance_core_share": {
+    "median": 0.9995721985664491,
+    "min": 0.998793337893684,
+    "max": 0.9998035935718507
+   },
+   "scheduling_delay_max_us_per_run": [
+    41.789,
+    122.491,
+    51.296,
+    167.94,
+    43.943
+   ],
+   "release_lag_max_us_per_run": [
+    214.075,
+    252.375,
+    212.091,
+    218.9,
+    253.436
+   ],
+   "response_max_us_per_run": [
+    3328.596,
+    2258.224,
+    1277.328,
+    1173.271,
+    3575.054
+   ],
+   "execution_max_us_per_run": [
+    3212.167,
+    2205.968,
+    1224.933,
+    1120.889,
+    3522.753
+   ],
+   "v1_cycles_total": 3004320,
+   "v2_sleeps_total": 2998921,
+   "outcomes_known_total": 2998921,
+   "misses_total": 882,
+   "miss_unknown_total": 0,
+   "dropped_releases_total": 1084,
+   "waits_over_500us_total": 0,
+   "wait_episodes_total": 0,
+   "displaced_total": 0,
+   "runs_with_misses": 5
+  },
+  {
+   "case": "e04d1500",
+   "runs": 5,
+   "usable_runs": 5,
+   "unusable": [],
+   "cycles_per_second_hz": {
+    "median": 499.9983356960266,
+    "min": 499.99665061827926,
+    "max": 499.999996310605
+   },
+   "v3_read_periodicity_average_hz": {
+    "median": 500.0400052912478,
+    "min": 500.0033016058388,
+    "max": 500.0421895182428
+   },
+   "read_p50_us": {
+    "median": 1500.191,
+    "min": 1500.185,
+    "max": 1500.196
+   },
+   "wakeup_latency_p50_us": {
+    "median": 54.324,
+    "min": 51.391,
+    "max": 54.654
+   },
+   "scheduling_delay_p99_9_us": {
+    "median": 9.267,
+    "min": 5.525,
+    "max": 9.877
+   },
+   "release_lag_p50_us": {
+    "median": 56.513,
+    "min": 52.083,
+    "max": 56.964
+   },
+   "release_lag_p99_9_us": {
+    "median": 98.689,
+    "min": 66.825,
+    "max": 101.677
+   },
+   "response_p50_us": {
+    "median": 1563.679,
+    "min": 1557.977,
+    "max": 1564.252
+   },
+   "response_p99_9_us": {
+    "median": 1627.28,
+    "min": 1585.769,
+    "max": 1631.477
+   },
+   "miss_fraction_known": {
+    "median": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "performance_core_share": {
+    "median": 0.9996604572509021,
+    "min": 0.9995505737674901,
+    "max": 0.9998435596503724
+   },
+   "scheduling_delay_max_us_per_run": [
+    89.654,
+    29.252,
+    32.426,
+    77.084,
+    38.349
+   ],
+   "release_lag_max_us_per_run": [
+    182.946,
+    167.793,
+    409.726,
+    194.898,
+    163.692
+   ],
+   "response_max_us_per_run": [
+    2083.28,
+    2059.803,
+    1937.786,
+    3301.109,
+    2371.175
+   ],
+   "execution_max_us_per_run": [
+    2024.708,
+    1967.164,
+    1874.218,
+    3242.878,
+    2309.724
+   ],
+   "v1_cycles_total": 1502026,
+   "v2_sleeps_total": 1499995,
+   "outcomes_known_total": 1499994,
+   "misses_total": 1499994,
+   "miss_unknown_total": 1,
+   "dropped_releases_total": 1500001,
+   "waits_over_500us_total": 0,
+   "wait_episodes_total": 0,
+   "displaced_total": 1,
+   "runs_with_misses": 5
+  },
+  {
+   "case": "o1",
+   "runs": 5,
+   "usable_runs": 5,
+   "unusable": [],
+   "cycles_per_second_hz": {
+    "median": 1000.0000004416673,
+    "min": 999.9866749210146,
+    "max": 1000.0000009983349
+   },
+   "v3_read_periodicity_average_hz": {
+    "median": 1000.0043830407228,
+    "min": 1000.0029563033924,
+    "max": 1000.2780309495962
+   },
+   "read_p50_us": {
+    "median": 0.585,
+    "min": 0.569,
+    "max": 1.174
+   },
+   "wakeup_latency_p50_us": null,
+   "scheduling_delay_p99_9_us": null,
+   "release_lag_p50_us": null,
+   "release_lag_p99_9_us": null,
+   "response_p50_us": null,
+   "response_p99_9_us": null,
+   "miss_fraction_known": null,
+   "performance_core_share": {
+    "median": 0.19258,
+    "min": 0.00102,
+    "max": 0.8880335071134282
+   },
+   "scheduling_delay_max_us_per_run": null,
+   "release_lag_max_us_per_run": null,
+   "response_max_us_per_run": null,
+   "execution_max_us_per_run": [
+    291.438,
+    286.839,
+    275.0,
+    52.627,
+    65.919
+   ],
+   "v1_cycles_total": 2999985,
+   "v2_sleeps_total": null,
+   "outcomes_known_total": null,
+   "misses_total": null,
+   "miss_unknown_total": null,
+   "dropped_releases_total": null,
+   "waits_over_500us_total": null,
+   "wait_episodes_total": null,
+   "displaced_total": null,
+   "runs_with_misses": null
+  }
+ ]
+}

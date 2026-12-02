@@ -1,0 +1,59 @@
+#!/bin/bash
+# Study 001 EXPLORATORY function-graph trace wrapper (NOTES.md, E03a stall follow-up).
+# Not part of the frozen protocol and never used by the session runner. It records a
+# function-graph trace of DRM's connector polling work item (output_poll_execute, the work found
+# running on the loop's CPU in every E03a stall) together with system-wide scheduler, workqueue
+# and interrupt events, to find which code holds the CPU without a preemption point. Function
+# graph tracing inflates the traced code's durations; these traces serve attribution only.
+#
+# Installed root-owned as /usr/local/sbin/s001-trace-g and allowed by its own sudoers line.
+# Like s001-trace, it runs only this fixed recording, never an arbitrary trace-cmd command.
+#
+#   s001-trace-g record NAME TID SECONDS   trace for SECONDS into OUT_DIR/NAME.dat
+#   s001-trace-g version                   print this script's sha256 (recorded per run)
+#
+# TID is only checked to be a live thread. The per-CPU ring buffer is enlarged to BUFFER_KB while
+# recording and restored afterwards, even on failure.
+set -euo pipefail
+export PATH=/usr/sbin:/usr/bin:/sbin:/bin
+
+readonly TRACE_CMD=/usr/bin/trace-cmd
+readonly OUT_DIR=/var/lib/s001-trace
+readonly BUFFER_FILE=/sys/kernel/tracing/buffer_size_kb
+readonly SLEEP=/usr/bin/sleep
+readonly BUFFER_KB=16384
+readonly MAX_SECONDS=900
+readonly GRAPH_FUNCTION=output_poll_execute
+
+readonly EVENTS=(
+  sched:sched_switch sched:sched_wakeup
+  workqueue:workqueue_execute_start workqueue:workqueue_execute_end
+  irq:irq_handler_entry irq:irq_handler_exit
+)
+
+die() { echo "s001-trace-g: $*" >&2; exit 2; }
+
+record() {
+  [[ $# -eq 3 ]] || die "usage: record NAME TID SECONDS"
+  local name=$1 tid=$2 seconds=$3
+  [[ $name =~ ^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$ ]] || die "invalid name: $name"
+  [[ $tid =~ ^[1-9][0-9]{0,9}$ && -d /proc/$tid ]] || die "not a live thread: $tid"
+  [[ $seconds =~ ^[1-9][0-9]{0,3}$ ]] && (( seconds <= MAX_SECONDS )) || die "seconds must be 1-$MAX_SECONDS"
+  local out=$OUT_DIR/$name.dat
+  [[ ! -e $out ]] || die "refusing to overwrite $out"
+  local old_kb args=() e rc=0
+  old_kb=$(<"$BUFFER_FILE")
+  [[ $old_kb =~ ^[0-9]+$ ]] || old_kb=${old_kb%% *}
+  for e in "${EVENTS[@]}"; do args+=(-e "$e"); done
+  umask 022
+  "$TRACE_CMD" record -C mono -b "$BUFFER_KB" -p function_graph -g "$GRAPH_FUNCTION" \
+    -o "$out" "${args[@]}" "$SLEEP" "$seconds" || rc=$?
+  echo "$old_kb" > "$BUFFER_FILE" || echo "s001-trace-g: could not restore $BUFFER_FILE to $old_kb" >&2
+  return "$rc"
+}
+
+case ${1:-} in
+  record) shift; record "$@" ;;
+  version) echo "s001-trace-g sha256=$(sha256sum "$0" | cut -d' ' -f1)" ;;
+  *) die "usage: record NAME TID SECONDS | version" ;;
+esac

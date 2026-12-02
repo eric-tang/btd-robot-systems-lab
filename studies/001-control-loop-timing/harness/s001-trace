@@ -1,0 +1,41 @@
+#!/bin/bash
+# Study 001 kernel trace wrapper (protocol.md §4, view V2). Installed root-owned as
+# /usr/local/sbin/s001-trace and allowed by one sudoers line, so runs can trace without a
+# password. Allowing trace-cmd itself would amount to full root (it runs any command as root
+# and writes any path); this wrapper only runs the protocol's fixed recording.
+#
+#   s001-trace record NAME TID SECONDS   trace for SECONDS into OUT_DIR/NAME.dat
+#   s001-trace abort                     stop a running recording early
+#   s001-trace version                   print this script's sha256 (recorded per run)
+set -euo pipefail
+export PATH=/usr/sbin:/usr/bin:/sbin:/bin
+
+readonly TRACE_CMD=/usr/bin/trace-cmd
+readonly OUT_DIR=/var/lib/s001-trace
+readonly SLEEP=/usr/bin/sleep
+
+die() { echo "s001-trace: $*" >&2; exit 2; }
+
+record() {
+  [[ $# -eq 3 ]] || die "usage: record NAME TID SECONDS"
+  local name=$1 tid=$2 seconds=$3
+  [[ $name =~ ^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$ ]] || die "invalid name: $name"
+  [[ $tid =~ ^[1-9][0-9]{0,9}$ && -d /proc/$tid ]] || die "not a live thread: $tid"
+  [[ $seconds =~ ^[1-9][0-9]{0,3}$ ]] && (( seconds <= 1800 )) || die "seconds must be 1-1800"
+  local out=$OUT_DIR/$name.dat
+  [[ ! -e $out ]] || die "refusing to overwrite $out"
+  umask 022
+  exec "$TRACE_CMD" record -C mono -o "$out" \
+    -e sched:sched_switch -f "prev_pid==$tid || next_pid==$tid" \
+    -e sched:sched_wakeup -f "pid==$tid" \
+    -e timer:hrtimer_start -f "common_pid==$tid" \
+    -e power:cpu_idle \
+    "$SLEEP" "$seconds"
+}
+
+case ${1:-} in
+  record) shift; record "$@" ;;
+  abort) pkill -INT -x sleep -P "$(pgrep -d, -x trace-cmd || echo 0)" || die "no recording running" ;;
+  version) echo "s001-trace sha256=$(sha256sum "$0" | cut -d' ' -f1)" ;;
+  *) die "usage: record NAME TID SECONDS | abort | version" ;;
+esac

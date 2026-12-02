@@ -1,0 +1,19 @@
+# Local connection details (host, user, address) — never commit
+harness/lab.env
+
+# ROS / colcon build outputs
+build/
+install/
+log/
+
+# Python
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.venv/
+
+# Raw measurement data: kept private, never in git
+data/raw/
+
+# Written on the test machine by harness/sync.sh
+REVISION
