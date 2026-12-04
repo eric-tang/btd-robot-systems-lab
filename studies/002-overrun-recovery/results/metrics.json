@@ -1,0 +1,134 @@
+{
+ "cases": {
+  "B0-time": {
+   "resume_tick": 6040,
+   "window_ticks": [
+    6000,
+    8040
+   ],
+   "resume_time_s": 0.604,
+   "window_s": [
+    0.6,
+    0.804
+   ],
+   "lag_at_resume_s": 0.0,
+   "shifted_baseline_dev_after_recovery": 0.0,
+   "ref_step": 0.0018748150046857814,
+   "kp_ref_step": 0.016873335042172033,
+   "tau_step": -0.00026789042081076797,
+   "baseline_ref_step_one_period": 0.0018748150046857814,
+   "baseline_tau_change_same_interval": -0.001330399390302106,
+   "q_dev_at_resume": 0.0,
+   "max_q_dev_after_resume": 0.0,
+   "window": {
+    "local_rmse": 0.0808651747688091,
+    "local_peak": 0.08788975242001074,
+    "plan_rmse": 0.0816223504596484,
+    "plan_peak": 0.08788986436875368,
+    "peak_abs_tau": 0.05073455613433819,
+    "peak_abs_qd": 1.8752105468119304
+   },
+   "whole": {
+    "local_rmse": 0.03918990049693577,
+    "local_peak": 0.08788975242001074,
+    "plan_rmse": 0.03956820515065989,
+    "plan_peak": 0.08788986436875368,
+    "peak_abs_tau": 0.0778429301848047,
+    "peak_abs_qd": 1.8752105468119304
+   }
+  },
+  "E1-sample": {
+   "resume_tick": 6040,
+   "window_ticks": [
+    6000,
+    8040
+   ],
+   "resume_time_s": 0.604,
+   "window_s": [
+    0.6,
+    0.804
+   ],
+   "lag_at_resume_s": 0.0040000000000000036,
+   "shifted_baseline_dev_after_recovery": 0.00013935914207141575,
+   "ref_step": 0.0018749950000060411,
+   "kp_ref_step": 0.01687495500005437,
+   "tau_step": -0.06893694667168304,
+   "baseline_ref_step_one_period": 0.0018748150046857814,
+   "baseline_tau_change_same_interval": -0.001330399390302106,
+   "q_dev_at_resume": 4.095973176188039e-07,
+   "max_q_dev_after_resume": 0.007370412993706554,
+   "window": {
+    "local_rmse": 0.07934509093166615,
+    "local_peak": 0.08562931076973285,
+    "plan_rmse": 0.086805745815078,
+    "plan_peak": 0.09177251636746964,
+    "peak_abs_tau": 0.050998812329501875,
+    "peak_abs_qd": 1.8476507752678122
+   },
+   "whole": {
+    "local_rmse": 0.03898631069579876,
+    "local_peak": 0.08747068378217648,
+    "plan_rmse": 0.04116728242139948,
+    "plan_peak": 0.09177251636746964,
+    "peak_abs_tau": 0.0778429301848047,
+    "peak_abs_qd": 1.8476507752678122
+   }
+  },
+  "E2-time": {
+   "resume_tick": 6040,
+   "window_ticks": [
+    6000,
+    8040
+   ],
+   "resume_time_s": 0.604,
+   "window_s": [
+    0.6,
+    0.804
+   ],
+   "lag_at_resume_s": 0.0,
+   "shifted_baseline_dev_after_recovery": 1.6973052141544542e-07,
+   "ref_step": 0.009374675006149913,
+   "kp_ref_step": 0.08437207505534922,
+   "tau_step": -0.0014398266163883067,
+   "baseline_ref_step_one_period": 0.0018748150046857814,
+   "baseline_tau_change_same_interval": -0.001330399390302106,
+   "q_dev_at_resume": 4.095973176188039e-07,
+   "max_q_dev_after_resume": 4.258489019581813e-06,
+   "window": {
+    "local_rmse": 0.08076809880192795,
+    "local_peak": 0.08788613869157097,
+    "plan_rmse": 0.08162071950137681,
+    "plan_peak": 0.08788621766641624,
+    "peak_abs_tau": 0.050998812329501875,
+    "peak_abs_qd": 1.8751850781901305
+   },
+   "whole": {
+    "local_rmse": 0.03916948035769256,
+    "local_peak": 0.08788613869157097,
+    "plan_rmse": 0.039567866352400095,
+    "plan_peak": 0.08788621766641624,
+    "peak_abs_tau": 0.0778429301848047,
+    "peak_abs_qd": 1.8751850781901305
+   }
+  }
+ },
+ "derived": {
+  "E2_ref_step_in_normal_steps": 5.000320022359276,
+  "E2_tau_step_minus_baseline_change_Nm": -0.00010942722608620059,
+  "E1_tau_drop_share_of_move_peak_torque": 0.8855903356672441,
+  "E1_max_dev_deg": 0.4222935578077677,
+  "E1_max_dev_at_0.1m_link_mm": 0.7370412993706554,
+  "E1_peak_qd_change_rel": -0.01469689448524758,
+  "E2_peak_qd_change_rel": -1.358173984422617e-05,
+  "E1_shifted_dev_share_of_max_dev": 0.01890791495543217,
+  "baseline_plan_peak_deg": 5.035718290306821,
+  "E1-sample_window_plan_rmse_excess": 0.005183395355429596,
+  "E1-sample_window_local_rmse_excess": -0.0015200838371429437,
+  "E1-sample_whole_plan_rmse_excess": 0.0015990772707395878,
+  "E1-sample_whole_local_rmse_excess": -0.00020358980113700798,
+  "E2-time_window_plan_rmse_excess": -1.6309582715895443e-06,
+  "E2-time_window_local_rmse_excess": -9.707596688114661e-05,
+  "E2-time_whole_plan_rmse_excess": -3.3879825979410416e-07,
+  "E2-time_whole_local_rmse_excess": -2.0420139243207402e-05
+ }
+}

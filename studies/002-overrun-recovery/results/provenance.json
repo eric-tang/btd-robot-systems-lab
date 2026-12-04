@@ -1,0 +1,13 @@
+{
+ "commit": "123b54c8ab5933c8356a5125f7d52760eb0d5c29",
+ "study_dir_clean": true,
+ "command": "python analysis.py results",
+ "environment": {
+  "mujoco": "3.17.0",
+  "numpy": "2.2.6",
+  "matplotlib": "3.10.9",
+  "python": "3.10.12",
+  "machine": "aarch64"
+ },
+ "reproducibility": "bit-exact only with the same MuJoCo version on the same architecture (MuJoCo docs)"
+}

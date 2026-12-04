@@ -1,0 +1,26 @@
+{
+ "label": "CONCEPTUAL ILLUSTRATION: values read from results/logs; asserted against the NOTES A8 intent entry",
+ "mapping": {
+  "K": 12.0,
+  "Q0_rad": 0.5,
+  "time_scale": 1000
+ },
+ "lead_mrad": {
+  "599ms": 87.47068378217648,
+  "just_before_604ms": 78.43445627362561,
+  "604ms_sample": 80.12468619610486,
+  "604ms_time": 87.62436620224872
+ },
+ "net_torque_mNm": {
+  "599ms": 50.998812329501874,
+  "604ms_sample": -17.938134342181165,
+  "604ms_time": 49.55898571311357
+ },
+ "joint_turn_during_gap_mrad": 9.22099258607767,
+ "displayed_deg": {
+  "599ms": 60.14041214210555,
+  "just_before_604ms": 53.9275597545858,
+  "604ms_sample": 55.08967624616322,
+  "604ms_time": 60.246076390771506
+ }
+}

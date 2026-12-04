@@ -1,0 +1,19 @@
+{
+ "label": "SYNTHETIC ILLUSTRATION for the article video. Not evidence; not part of the formal study.",
+ "why": "40 ms makes the effect visible at real-time scale; the formal case is 4 ms (protocol.md).",
+ "params": {
+  "physics_dt": 0.0001,
+  "steps_per_period": 10,
+  "kp": 9.0,
+  "kd": 0.4,
+  "q0": 0.0,
+  "q1": 1.0,
+  "t_start": 0.1,
+  "t_move": 1.0,
+  "horizon": 2.0
+ },
+ "gap": {
+  "first": 600,
+  "count": 40
+ }
+}

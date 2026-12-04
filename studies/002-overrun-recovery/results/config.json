@@ -1,0 +1,63 @@
+{
+ "protocol": "protocol.md v1.0",
+ "params": {
+  "physics_dt": 0.0001,
+  "steps_per_period": 10,
+  "kp": 9.0,
+  "kd": 0.4,
+  "q0": 0.0,
+  "q1": 1.0,
+  "t_start": 0.1,
+  "t_move": 1.0,
+  "horizon": 2.0
+ },
+ "gap": {
+  "first": 600,
+  "count": 4
+ },
+ "recovery_s": 0.2,
+ "cases": {
+  "B0-time": {
+   "policy": "time",
+   "gap": false
+  },
+  "B0-sample": {
+   "policy": "sample",
+   "gap": false
+  },
+  "E1-sample": {
+   "policy": "sample",
+   "gap": true
+  },
+  "E2-time": {
+   "policy": "time",
+   "gap": true
+  }
+ },
+ "finer_steps": [
+  {
+   "physics_dt": 5e-05,
+   "steps_per_period": 20,
+   "kp": 9.0,
+   "kd": 0.4,
+   "q0": 0.0,
+   "q1": 1.0,
+   "t_start": 0.1,
+   "t_move": 1.0,
+   "horizon": 2.0
+  },
+  {
+   "physics_dt": 2.5e-05,
+   "steps_per_period": 40,
+   "kp": 9.0,
+   "kd": 0.4,
+   "q0": 0.0,
+   "q1": 1.0,
+   "t_start": 0.1,
+   "t_move": 1.0,
+   "horizon": 2.0
+  }
+ ],
+ "model": "model.xml",
+ "model_sha256": "288c7448c4a203c33bc153d2e65297a0110ed92918d7208467d40064b615c228"
+}

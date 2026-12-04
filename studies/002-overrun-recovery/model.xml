@@ -1,0 +1,19 @@
+<!-- Study 002 plant: one hinge, direct torque motor, viscous damping. PILOT candidate values, not frozen.
+     Inertia 0.01 kg m^2 about the hinge (inertial frame on the axis, principal axes aligned).
+     Joint damping 0.02 N m s/rad. No gravity, no contacts, no control or force limits.
+     implicitfast: MuJoCo's recommended integrator; damping is integrated implicitly. -->
+<mujoco model="study002-hinge">
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep="1e-4" integrator="implicitfast" gravity="0 0 0">
+    <flag contact="disable"/>
+  </option>
+  <worldbody>
+    <body name="link">
+      <joint name="hinge" type="hinge" axis="0 0 1" damping="0.02"/>
+      <inertial pos="0 0 0" mass="1" diaginertia="0.01 0.01 0.01"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="torque" joint="hinge" gear="1"/>
+  </actuator>
+</mujoco>

@@ -1,0 +1,185 @@
+{
+ "params": {
+  "physics_dt": 0.0001,
+  "steps_per_period": 10,
+  "kp": 9.0,
+  "kd": 0.4,
+  "q0": 0.0,
+  "q1": 1.0,
+  "t_start": 0.1,
+  "t_move": 1.0,
+  "horizon": 2.0
+ },
+ "gap": {
+  "first": 600,
+  "count": 4
+ },
+ "recovery_s": 0.2,
+ "baseline_equivalence_bitwise": true,
+ "baseline": {
+  "resume_tick": 6040,
+  "window_ticks": [
+   6000,
+   8040
+  ],
+  "ref_step": 0.0018748150046857814,
+  "kp_ref_step": 0.016873335042172033,
+  "tau_step": -0.00026789042081076797,
+  "baseline_ref_step_one_period": 0.0018748150046857814,
+  "baseline_tau_change_same_interval": -0.001330399390302106,
+  "q_dev_at_resume": 0.0,
+  "max_q_dev_after_resume": 0.0,
+  "window": {
+   "local_rmse": 0.0808651747688091,
+   "local_peak": 0.08788975242001074,
+   "plan_rmse": 0.0816223504596484,
+   "plan_peak": 0.08788986436875368,
+   "peak_abs_tau": 0.05073455613433819,
+   "peak_abs_qd": 1.8752105468119304
+  },
+  "whole": {
+   "local_rmse": 0.03918990049693577,
+   "local_peak": 0.08788975242001074,
+   "plan_rmse": 0.03956820515065989,
+   "plan_peak": 0.08788986436875368,
+   "peak_abs_tau": 0.0778429301848047,
+   "peak_abs_qd": 1.8752105468119304
+  }
+ },
+ "sample": {
+  "resume_tick": 6040,
+  "window_ticks": [
+   6000,
+   8040
+  ],
+  "ref_step": 0.0018749950000060411,
+  "kp_ref_step": 0.01687495500005437,
+  "tau_step": -0.06893694667168304,
+  "baseline_ref_step_one_period": 0.0018748150046857814,
+  "baseline_tau_change_same_interval": -0.001330399390302106,
+  "q_dev_at_resume": 4.095973176188039e-07,
+  "max_q_dev_after_resume": 0.007370412993706554,
+  "window": {
+   "local_rmse": 0.07934509093166615,
+   "local_peak": 0.08562931076973285,
+   "plan_rmse": 0.086805745815078,
+   "plan_peak": 0.09177251636746964,
+   "peak_abs_tau": 0.050998812329501875,
+   "peak_abs_qd": 1.8476507752678122
+  },
+  "whole": {
+   "local_rmse": 0.03898631069579876,
+   "local_peak": 0.08747068378217648,
+   "plan_rmse": 0.04116728242139948,
+   "plan_peak": 0.09177251636746964,
+   "peak_abs_tau": 0.0778429301848047,
+   "peak_abs_qd": 1.8476507752678122
+  }
+ },
+ "time": {
+  "resume_tick": 6040,
+  "window_ticks": [
+   6000,
+   8040
+  ],
+  "ref_step": 0.009374675006149913,
+  "kp_ref_step": 0.08437207505534922,
+  "tau_step": -0.0014398266163883067,
+  "baseline_ref_step_one_period": 0.0018748150046857814,
+  "baseline_tau_change_same_interval": -0.001330399390302106,
+  "q_dev_at_resume": 4.095973176188039e-07,
+  "max_q_dev_after_resume": 4.258489019581813e-06,
+  "window": {
+   "local_rmse": 0.08076809880192795,
+   "local_peak": 0.08788613869157097,
+   "plan_rmse": 0.08162071950137681,
+   "plan_peak": 0.08788621766641624,
+   "peak_abs_tau": 0.050998812329501875,
+   "peak_abs_qd": 1.8751850781901305
+  },
+  "whole": {
+   "local_rmse": 0.03916948035769256,
+   "local_peak": 0.08788613869157097,
+   "plan_rmse": 0.039567866352400095,
+   "plan_peak": 0.08788621766641624,
+   "peak_abs_tau": 0.0778429301848047,
+   "peak_abs_qd": 1.8751850781901305
+  }
+ },
+ "step_sensitivity": {
+  "physics_dt": 5e-05,
+  "sample": {
+   "resume_tick": 12080,
+   "window_ticks": [
+    12000,
+    16080
+   ],
+   "ref_step": 0.0018749950000060411,
+   "kp_ref_step": 0.01687495500005437,
+   "tau_step": -0.06893697392715226,
+   "baseline_ref_step_one_period": 0.0018748150046857814,
+   "baseline_tau_change_same_interval": -0.0013304744143781688,
+   "q_dev_at_resume": 4.0303210208092466e-07,
+   "max_q_dev_after_resume": 0.007371844438794128,
+   "window": {
+    "local_rmse": 0.0793004747546908,
+    "local_peak": 0.08563159841917845,
+    "plan_rmse": 0.08680321640698686,
+    "plan_peak": 0.09177226095967528,
+    "peak_abs_tau": 0.05099270011553192,
+    "peak_abs_qd": 1.8477148799091982
+   },
+   "whole": {
+    "local_rmse": 0.038965871319126884,
+    "local_peak": 0.0874730031163054,
+    "plan_rmse": 0.04116771753590473,
+    "plan_peak": 0.09177226095967528,
+    "peak_abs_tau": 0.07784240177389129,
+    "peak_abs_qd": 1.8477148799091982
+   }
+  },
+  "time": {
+   "resume_tick": 12080,
+   "window_ticks": [
+    12000,
+    16080
+   ],
+   "ref_step": 0.009374675006149913,
+   "kp_ref_step": 0.08437207505534922,
+   "tau_step": -0.0014398538718575216,
+   "baseline_ref_step_one_period": 0.0018748150046857814,
+   "baseline_tau_change_same_interval": -0.0013304744143781688,
+   "q_dev_at_resume": 4.0303210208092466e-07,
+   "max_q_dev_after_resume": 4.259994540567469e-06,
+   "window": {
+    "local_rmse": 0.08072262769328757,
+    "local_peak": 0.08788768524262008,
+    "plan_rmse": 0.08161738421895993,
+    "plan_peak": 0.08788775424353262,
+    "peak_abs_tau": 0.05099270011553192,
+    "peak_abs_qd": 1.8752186178624577
+   },
+   "whole": {
+    "local_rmse": 0.039148944403655565,
+    "local_peak": 0.08788768524262008,
+    "plan_rmse": 0.039568385754596834,
+    "plan_peak": 0.08788775424353262,
+    "peak_abs_tau": 0.07784240177389129,
+    "peak_abs_qd": 1.8752186178624577
+   }
+  }
+ },
+ "repeatable_bitwise": true,
+ "environment": {
+  "mujoco": "3.17.0",
+  "numpy": "2.2.6",
+  "matplotlib": "3.10.9",
+  "python": "3.10.12",
+  "machine": "aarch64"
+ },
+ "figures": [
+  "ref_around_gap",
+  "response_torque",
+  "plan_vs_local_error"
+ ]
+}

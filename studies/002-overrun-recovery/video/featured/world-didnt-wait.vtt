@@ -1,0 +1,26 @@
+WEBVTT
+
+1
+00:00.000 --> 00:03.500
+The reference (ghost) leads the joint.
+CONCEPTUAL ILLUSTRATION: angles ×12 · slowed ×1000 · simulated, not measured.
+
+2
+00:03.500 --> 00:08.700
+Updates stop. The reference freezes. The joint keeps turning.
+CONCEPTUAL ILLUSTRATION: angles ×12 · slowed ×1000 · simulated, not measured.
+
+3
+00:08.700 --> 00:09.500
+Updates resume, from the same state.
+CONCEPTUAL ILLUSTRATION: angles ×12 · slowed ×1000 · simulated, not measured.
+
+4
+00:09.500 --> 00:13.500
+Two ways to resume: different gaps to the reference.
+CONCEPTUAL ILLUSTRATION: angles ×12 · slowed ×1000 · simulated, not measured.
+
+5
+00:13.500 --> 00:18.000
+Net commanded torque, before → after resuming.
+CONCEPTUAL ILLUSTRATION: angles ×12 · slowed ×1000 · simulated, not measured.
