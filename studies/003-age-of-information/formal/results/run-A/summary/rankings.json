@@ -1,0 +1,3834 @@
+{
+ "act3": {
+  "III-100-d8": [
+   {
+    "variant": "offset 0 spec",
+    "scope": "W",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "PP1-before",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "PP1-after",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "W",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "PP1-before",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "PP1-after",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "W",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "PP1-before",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "PP1-after",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "W",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "PP1-before",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "PP1-after",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "W",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "PP1-before",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "PP1-after",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "W",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "PP1-before",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "PP1-after",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "W",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "PP1-before",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "PP1-after",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "W",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "PP1-before",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "PP1-after",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "W",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "PP1-before",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "PP1-after",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "W",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "PP1-before",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "PP1-after",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "W",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "PP1-before",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "PP1-after",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "W",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "PP1-before",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "PP1-after",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "W",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "P1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "P2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "P3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "P4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "J1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "J2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "J3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "J4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "PP1-before",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "PP1-after",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "W",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "P1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "P2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "P3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "P4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "J1",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "J2",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "J3",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "J4",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "PP1-before",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "PP1-after",
+    "position": "nominal=timestamp<raw",
+    "command": "nominal=timestamp<raw"
+   }
+  ],
+  "III-100-alt5-11": [
+   {
+    "variant": "offset 0 spec",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   }
+  ],
+  "III-100-d11": [
+   {
+    "variant": "offset 0 spec",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order rx_first",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "order start_first",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   }
+  ],
+  "III-100-alt11-5": [
+   {
+    "variant": "offset 0 spec",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0 spec",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.1",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.2",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.3",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.4",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.5",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.6",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.7",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.8",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 0.9",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "W",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "P4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J1",
+    "position": "timestamp<nominal<raw",
+    "command": "nominal<timestamp<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J2",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J3",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "J4",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<raw<nominal"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "PP1-before",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   },
+   {
+    "variant": "offset 2.5",
+    "scope": "PP1-after",
+    "position": "timestamp<nominal<raw",
+    "command": "timestamp<nominal<raw"
+   }
+  ]
+ },
+ "act2": {
+  "s80": [
+   {
+    "variant": "offset 0",
+    "fifo100_age_mean": 12.5,
+    "latest200_age_mean": 13.5,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.13956967500728637,
+    "latest200_tau_rms": 0.14979852933323062,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.1",
+    "fifo100_age_mean": 13.400000000000004,
+    "latest200_age_mean": 14.400000000000002,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14912923892250052,
+    "latest200_tau_rms": 0.1594126311709625,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.2",
+    "fifo100_age_mean": 13.300000000000004,
+    "latest200_age_mean": 14.300000000000004,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14806577916128785,
+    "latest200_tau_rms": 0.15834353526923114,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.3",
+    "fifo100_age_mean": 13.199999999999996,
+    "latest200_age_mean": 14.199999999999996,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14700262282094984,
+    "latest200_tau_rms": 0.15727464198448468,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.4",
+    "fifo100_age_mean": 13.099999999999996,
+    "latest200_age_mean": 14.099999999999998,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14593977768508246,
+    "latest200_tau_rms": 0.1562059565536648,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.5",
+    "fifo100_age_mean": 13.0,
+    "latest200_age_mean": 14.0,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.1448772517657575,
+    "latest200_tau_rms": 0.1551374843590974,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.6",
+    "fifo100_age_mean": 12.900000000000004,
+    "latest200_age_mean": 13.900000000000004,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14381505331178795,
+    "latest200_tau_rms": 0.15406923093345967,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.7",
+    "fifo100_age_mean": 12.800000000000004,
+    "latest200_age_mean": 13.800000000000004,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14275319081734997,
+    "latest200_tau_rms": 0.15300120196495054,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.8",
+    "fifo100_age_mean": 12.699999999999996,
+    "latest200_age_mean": 13.699999999999996,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14169167303097924,
+    "latest200_tau_rms": 0.15193340330267335,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.9",
+    "fifo100_age_mean": 12.599999999999996,
+    "latest200_age_mean": 13.599999999999996,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14063050896496074,
+    "latest200_tau_rms": 0.1508658409622421,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 2",
+    "fifo100_age_mean": 12.5,
+    "latest200_age_mean": 13.5,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.13956975017844084,
+    "latest200_tau_rms": 0.14979852214485925,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 2.5",
+    "fifo100_age_mean": 13.0,
+    "latest200_age_mean": 14.0,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.1448772555344022,
+    "latest200_tau_rms": 0.15513749505949048,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "order rx_first",
+    "fifo100_age_mean": 13.5,
+    "latest200_age_mean": 14.5,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.15019299454154164,
+    "latest200_tau_rms": 0.16048192459334754,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "order start_first",
+    "fifo100_age_mean": 12.5,
+    "latest200_age_mean": 14.5,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.13956967500728637,
+    "latest200_tau_rms": 0.16048204901925756,
+    "command_smaller": "fifo100"
+   }
+  ],
+  "s79": [
+   {
+    "variant": "offset 0",
+    "fifo100_age_mean": 12.5,
+    "latest200_age_mean": 14.29,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.13956967500728637,
+    "latest200_tau_rms": 0.1578702734902886,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.1",
+    "fifo100_age_mean": 12.400000000000004,
+    "latest200_age_mean": 14.285000000000002,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.1385097318490337,
+    "latest200_tau_rms": 0.15785922778798092,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.2",
+    "fifo100_age_mean": 13.300000000000004,
+    "latest200_age_mean": 14.280000000000003,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14806577916128785,
+    "latest200_tau_rms": 0.1578417211781888,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.3",
+    "fifo100_age_mean": 13.199999999999996,
+    "latest200_age_mean": 14.264999999999997,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14700262282094984,
+    "latest200_tau_rms": 0.15772113347077335,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.4",
+    "fifo100_age_mean": 13.099999999999996,
+    "latest200_age_mean": 14.264999999999999,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14593977768508246,
+    "latest200_tau_rms": 0.15776433755427122,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.5",
+    "fifo100_age_mean": 13.0,
+    "latest200_age_mean": 14.275,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.1448772517657575,
+    "latest200_tau_rms": 0.1578034301904659,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.6",
+    "fifo100_age_mean": 12.900000000000004,
+    "latest200_age_mean": 14.275000000000002,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14381505331178795,
+    "latest200_tau_rms": 0.15782969080084466,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.7",
+    "fifo100_age_mean": 12.800000000000004,
+    "latest200_age_mean": 14.280000000000003,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14275319081734997,
+    "latest200_tau_rms": 0.15785210131815514,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.8",
+    "fifo100_age_mean": 12.699999999999996,
+    "latest200_age_mean": 14.284999999999997,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14169167303097924,
+    "latest200_tau_rms": 0.1578659098123573,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 0.9",
+    "fifo100_age_mean": 12.599999999999996,
+    "latest200_age_mean": 14.284999999999998,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.14063050896496074,
+    "latest200_tau_rms": 0.15786948329711087,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 2",
+    "fifo100_age_mean": 12.5,
+    "latest200_age_mean": 14.29,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.13956975017844084,
+    "latest200_tau_rms": 0.15787031130806695,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "offset 2.5",
+    "fifo100_age_mean": 13.0,
+    "latest200_age_mean": 14.275,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.1448772555344022,
+    "latest200_tau_rms": 0.15780349381196263,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "order rx_first",
+    "fifo100_age_mean": 12.5,
+    "latest200_age_mean": 14.385,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.13956967500728637,
+    "latest200_tau_rms": 0.158928183815236,
+    "command_smaller": "fifo100"
+   },
+   {
+    "variant": "order start_first",
+    "fifo100_age_mean": 12.5,
+    "latest200_age_mean": 14.37,
+    "age_younger": "fifo100",
+    "fifo100_tau_rms": 0.13956967500728637,
+    "latest200_tau_rms": 0.15891524674333235,
+    "command_smaller": "fifo100"
+   }
+  ]
+ }
+}

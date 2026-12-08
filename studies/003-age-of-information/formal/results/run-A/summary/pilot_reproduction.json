@@ -1,0 +1,1392 @@
+{
+ "all_within_tolerance": true,
+ "max_rel_dev": 1.6493059200777423e-16,
+ "rows": [
+  {
+   "id": "I-1k-d0",
+   "method": "raw",
+   "metric": "age_mean",
+   "pilot": 0.0,
+   "formal": 0.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d0",
+   "method": "raw",
+   "metric": "age_sd",
+   "pilot": 0.0,
+   "formal": 0.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d0",
+   "method": "raw",
+   "metric": "age_max",
+   "pilot": 0.0,
+   "formal": 0.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d0",
+   "method": "raw",
+   "metric": "completed",
+   "pilot": 1000,
+   "formal": 1000,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d0",
+   "method": "raw",
+   "metric": "discarded",
+   "pilot": 0,
+   "formal": 0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d0",
+   "method": "raw",
+   "metric": "pos_rms",
+   "pilot": 0.0,
+   "formal": 0.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d0",
+   "method": "raw",
+   "metric": "pos_max",
+   "pilot": 0.0,
+   "formal": 0.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d0",
+   "method": "raw",
+   "metric": "pos_mean",
+   "pilot": 0.0,
+   "formal": 0.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d0",
+   "method": "raw",
+   "metric": "vel_rms",
+   "pilot": 0.0,
+   "formal": 0.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d0",
+   "method": "raw",
+   "metric": "tau_rms",
+   "pilot": 0.0,
+   "formal": 0.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d0",
+   "method": "raw",
+   "metric": "tau_max",
+   "pilot": 0.0,
+   "formal": 0.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d0",
+   "method": "raw",
+   "metric": "tau_mean",
+   "pilot": 0.0,
+   "formal": 0.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d0",
+   "method": "raw",
+   "metric": "eP_rms",
+   "pilot": 0.0,
+   "formal": 0.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d0",
+   "method": "raw",
+   "metric": "eD_rms",
+   "pilot": 0.0,
+   "formal": 0.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d4",
+   "method": "raw",
+   "metric": "age_mean",
+   "pilot": 4.0,
+   "formal": 4.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d4",
+   "method": "raw",
+   "metric": "age_sd",
+   "pilot": 0.0,
+   "formal": 0.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d4",
+   "method": "raw",
+   "metric": "age_max",
+   "pilot": 4.0,
+   "formal": 4.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d4",
+   "method": "raw",
+   "metric": "completed",
+   "pilot": 1000,
+   "formal": 1000,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d4",
+   "method": "raw",
+   "metric": "discarded",
+   "pilot": 0,
+   "formal": 0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d4",
+   "method": "raw",
+   "metric": "pos_rms",
+   "pilot": 4.780717287728995,
+   "formal": 4.780717287728995,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d4",
+   "method": "raw",
+   "metric": "pos_max",
+   "pilot": 7.500752958753798,
+   "formal": 7.500752958753798,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d4",
+   "method": "raw",
+   "metric": "pos_mean",
+   "pilot": -3.9980662309383757,
+   "formal": -3.9980662309383757,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d4",
+   "method": "raw",
+   "metric": "vel_rms",
+   "pilot": 0.016467969710791286,
+   "formal": 0.016467969710791286,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d4",
+   "method": "raw",
+   "metric": "tau_rms",
+   "pilot": 0.043532142059557674,
+   "formal": 0.043532142059557674,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d4",
+   "method": "raw",
+   "metric": "tau_max",
+   "pilot": 0.06856417128031111,
+   "formal": 0.06856417128031111,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d4",
+   "method": "raw",
+   "metric": "tau_mean",
+   "pilot": 0.03609465072265312,
+   "formal": 0.03609465072265312,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d4",
+   "method": "raw",
+   "metric": "eP_rms",
+   "pilot": 0.04302645558956096,
+   "formal": 0.04302645558956096,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "I-1k-d4",
+   "method": "raw",
+   "metric": "eD_rms",
+   "pilot": 0.006587187884316515,
+   "formal": 0.006587187884316515,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-100-fifo-s80",
+   "method": "raw",
+   "metric": "age_mean",
+   "pilot": 12.5,
+   "formal": 12.5,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-100-fifo-s80",
+   "method": "raw",
+   "metric": "age_sd",
+   "pilot": 2.8722813232690143,
+   "formal": 2.8722813232690143,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-100-fifo-s80",
+   "method": "raw",
+   "metric": "age_max",
+   "pilot": 17.0,
+   "formal": 17.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-100-fifo-s80",
+   "method": "raw",
+   "metric": "completed",
+   "pilot": 100,
+   "formal": 100,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-100-fifo-s80",
+   "method": "raw",
+   "metric": "discarded",
+   "pilot": 0,
+   "formal": 0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-100-fifo-s80",
+   "method": "raw",
+   "metric": "pos_rms",
+   "pilot": 15.327553490777497,
+   "formal": 15.327553490777497,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-100-fifo-s80",
+   "method": "raw",
+   "metric": "pos_max",
+   "pilot": 31.871888033624117,
+   "formal": 31.871888033624117,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-100-fifo-s80",
+   "method": "raw",
+   "metric": "pos_mean",
+   "pilot": -12.489418145945615,
+   "formal": -12.489418145945615,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-100-fifo-s80",
+   "method": "raw",
+   "metric": "vel_rms",
+   "pilot": 0.052737842071862245,
+   "formal": 0.052737842071862245,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-100-fifo-s80",
+   "method": "raw",
+   "metric": "tau_rms",
+   "pilot": 0.13956967500728637,
+   "formal": 0.13956967500728637,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-100-fifo-s80",
+   "method": "raw",
+   "metric": "tau_max",
+   "pilot": 0.291289871124623,
+   "formal": 0.291289871124623,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-100-fifo-s80",
+   "method": "raw",
+   "metric": "tau_mean",
+   "pilot": 0.11281608029591954,
+   "formal": 0.11281608029591954,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-100-fifo-s80",
+   "method": "raw",
+   "metric": "eP_rms",
+   "pilot": 0.1379479814169975,
+   "formal": 0.1379479814169975,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-100-fifo-s80",
+   "method": "raw",
+   "metric": "eD_rms",
+   "pilot": 0.0210951368287449,
+   "formal": 0.0210951368287449,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-fifo-s80",
+   "method": "raw",
+   "metric": "age_mean",
+   "pilot": 232.0,
+   "formal": 232.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-fifo-s80",
+   "method": "raw",
+   "metric": "age_sd",
+   "pilot": 108.25663951924612,
+   "formal": 108.25663951924612,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-fifo-s80",
+   "method": "raw",
+   "metric": "age_max",
+   "pilot": 420.0,
+   "formal": 420.00000000000006,
+   "rel_dev": 1.353414734781143e-16,
+   "ok": true
+  },
+  {
+   "id": "II-200-fifo-s80",
+   "method": "raw",
+   "metric": "completed",
+   "pilot": 125,
+   "formal": 125,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-fifo-s80",
+   "method": "raw",
+   "metric": "discarded",
+   "pilot": 0,
+   "formal": 0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-fifo-s80",
+   "method": "raw",
+   "metric": "pos_rms",
+   "pilot": 370.7625717088533,
+   "formal": 370.7625717088533,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-fifo-s80",
+   "method": "raw",
+   "metric": "pos_max",
+   "pilot": 571.8613023945713,
+   "formal": 571.8613023945713,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-fifo-s80",
+   "method": "raw",
+   "metric": "pos_mean",
+   "pilot": -299.5034566709977,
+   "formal": -299.5034566709977,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-fifo-s80",
+   "method": "raw",
+   "metric": "vel_rms",
+   "pilot": 0.8515051221255505,
+   "formal": 0.8515051221255505,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-fifo-s80",
+   "method": "raw",
+   "metric": "tau_rms",
+   "pilot": 3.286278257800261,
+   "formal": 3.286278257800261,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-fifo-s80",
+   "method": "raw",
+   "metric": "tau_max",
+   "pilot": 4.959234342131067,
+   "formal": 4.959234342131067,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-fifo-s80",
+   "method": "raw",
+   "metric": "tau_mean",
+   "pilot": 2.7358914982600484,
+   "formal": 2.7358914982600484,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-fifo-s80",
+   "method": "raw",
+   "metric": "eP_rms",
+   "pilot": 3.3368631453796795,
+   "formal": 3.3368631453796795,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-fifo-s80",
+   "method": "raw",
+   "metric": "eD_rms",
+   "pilot": 0.3406020488502202,
+   "formal": 0.3406020488502202,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-latest-s80",
+   "method": "raw",
+   "metric": "age_mean",
+   "pilot": 13.5,
+   "formal": 13.5,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-latest-s80",
+   "method": "raw",
+   "metric": "age_sd",
+   "pilot": 2.692582403567252,
+   "formal": 2.6925824035672523,
+   "rel_dev": 1.6493059200777423e-16,
+   "ok": true
+  },
+  {
+   "id": "II-200-latest-s80",
+   "method": "raw",
+   "metric": "age_max",
+   "pilot": 19.0,
+   "formal": 19.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-latest-s80",
+   "method": "raw",
+   "metric": "completed",
+   "pilot": 125,
+   "formal": 125,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-latest-s80",
+   "method": "raw",
+   "metric": "discarded",
+   "pilot": 75,
+   "formal": 75,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-latest-s80",
+   "method": "raw",
+   "metric": "pos_rms",
+   "pilot": 16.450833991428986,
+   "formal": 16.450833991428986,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-latest-s80",
+   "method": "raw",
+   "metric": "pos_max",
+   "pilot": 35.532280530909624,
+   "formal": 35.532280530909624,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-latest-s80",
+   "method": "raw",
+   "metric": "pos_mean",
+   "pilot": -13.487301135988538,
+   "formal": -13.487301135988538,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-latest-s80",
+   "method": "raw",
+   "metric": "vel_rms",
+   "pilot": 0.056580480691118394,
+   "formal": 0.056580480691118394,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-latest-s80",
+   "method": "raw",
+   "metric": "tau_rms",
+   "pilot": 0.14979852933323062,
+   "formal": 0.14979852933323062,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-latest-s80",
+   "method": "raw",
+   "metric": "tau_max",
+   "pilot": 0.32510297602153226,
+   "formal": 0.32510297602153226,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-latest-s80",
+   "method": "raw",
+   "metric": "tau_mean",
+   "pilot": 0.12184531070574396,
+   "formal": 0.12184531070574396,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-latest-s80",
+   "method": "raw",
+   "metric": "eP_rms",
+   "pilot": 0.14805750592286085,
+   "formal": 0.14805750592286085,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "II-200-latest-s80",
+   "method": "raw",
+   "metric": "eD_rms",
+   "pilot": 0.022632192276447357,
+   "formal": 0.022632192276447357,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "raw",
+   "metric": "age_mean",
+   "pilot": 12.5,
+   "formal": 12.5,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "raw",
+   "metric": "age_sd",
+   "pilot": 2.8722813232690143,
+   "formal": 2.8722813232690143,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "raw",
+   "metric": "age_max",
+   "pilot": 17.0,
+   "formal": 17.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "raw",
+   "metric": "completed",
+   "pilot": 100,
+   "formal": 100,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "raw",
+   "metric": "discarded",
+   "pilot": 0,
+   "formal": 0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "raw",
+   "metric": "pos_rms",
+   "pilot": 15.327553490777497,
+   "formal": 15.327553490777497,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "raw",
+   "metric": "pos_max",
+   "pilot": 31.871888033624117,
+   "formal": 31.871888033624117,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "raw",
+   "metric": "pos_mean",
+   "pilot": -12.489418145945615,
+   "formal": -12.489418145945615,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "raw",
+   "metric": "vel_rms",
+   "pilot": 0.052737842071862245,
+   "formal": 0.052737842071862245,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "raw",
+   "metric": "tau_rms",
+   "pilot": 0.13956967500728637,
+   "formal": 0.13956967500728637,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "raw",
+   "metric": "tau_max",
+   "pilot": 0.291289871124623,
+   "formal": 0.291289871124623,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "raw",
+   "metric": "tau_mean",
+   "pilot": 0.11281608029591954,
+   "formal": 0.11281608029591954,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "raw",
+   "metric": "eP_rms",
+   "pilot": 0.1379479814169975,
+   "formal": 0.1379479814169975,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "raw",
+   "metric": "eD_rms",
+   "pilot": 0.0210951368287449,
+   "formal": 0.0210951368287449,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "nominal",
+   "metric": "age_mean",
+   "pilot": 12.5,
+   "formal": 12.5,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "nominal",
+   "metric": "age_sd",
+   "pilot": 2.8722813232690143,
+   "formal": 2.8722813232690143,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "nominal",
+   "metric": "age_max",
+   "pilot": 17.0,
+   "formal": 17.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "nominal",
+   "metric": "completed",
+   "pilot": 100,
+   "formal": 100,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "nominal",
+   "metric": "discarded",
+   "pilot": 0,
+   "formal": 0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "nominal",
+   "metric": "pos_rms",
+   "pilot": 0.37173885314800337,
+   "formal": 0.37173885314800337,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "nominal",
+   "metric": "pos_max",
+   "pilot": 0.843017130113255,
+   "formal": 0.843017130113255,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "nominal",
+   "metric": "pos_mean",
+   "pilot": -0.0073684730201858395,
+   "formal": -0.0073684730201858395,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "nominal",
+   "metric": "vel_rms",
+   "pilot": 0.052737842071862245,
+   "formal": 0.052737842071862245,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "nominal",
+   "metric": "tau_rms",
+   "pilot": 0.024389204328214748,
+   "formal": 0.024389204328214748,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "nominal",
+   "metric": "tau_max",
+   "pilot": 0.047022082203764526,
+   "formal": 0.047022082203764526,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "nominal",
+   "metric": "tau_mean",
+   "pilot": 0.00047763323959065573,
+   "formal": 0.00047763323959065573,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "nominal",
+   "metric": "eP_rms",
+   "pilot": 0.00334564967833203,
+   "formal": 0.00334564967833203,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "nominal",
+   "metric": "eD_rms",
+   "pilot": 0.0210951368287449,
+   "formal": 0.0210951368287449,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "timestamp",
+   "metric": "age_mean",
+   "pilot": 12.5,
+   "formal": 12.5,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "timestamp",
+   "metric": "age_sd",
+   "pilot": 2.8722813232690143,
+   "formal": 2.8722813232690143,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "timestamp",
+   "metric": "age_max",
+   "pilot": 17.0,
+   "formal": 17.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "timestamp",
+   "metric": "completed",
+   "pilot": 100,
+   "formal": 100,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "timestamp",
+   "metric": "discarded",
+   "pilot": 0,
+   "formal": 0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "timestamp",
+   "metric": "pos_rms",
+   "pilot": 0.37173885314800337,
+   "formal": 0.37173885314800337,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "timestamp",
+   "metric": "pos_max",
+   "pilot": 0.843017130113255,
+   "formal": 0.843017130113255,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "timestamp",
+   "metric": "pos_mean",
+   "pilot": -0.0073684730201858395,
+   "formal": -0.0073684730201858395,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "timestamp",
+   "metric": "vel_rms",
+   "pilot": 0.052737842071862245,
+   "formal": 0.052737842071862245,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "timestamp",
+   "metric": "tau_rms",
+   "pilot": 0.024389204328214748,
+   "formal": 0.024389204328214748,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "timestamp",
+   "metric": "tau_max",
+   "pilot": 0.047022082203764526,
+   "formal": 0.047022082203764526,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "timestamp",
+   "metric": "tau_mean",
+   "pilot": 0.00047763323959065573,
+   "formal": 0.00047763323959065573,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "timestamp",
+   "metric": "eP_rms",
+   "pilot": 0.00334564967833203,
+   "formal": 0.00334564967833203,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-d8",
+   "method": "timestamp",
+   "metric": "eD_rms",
+   "pilot": 0.0210951368287449,
+   "formal": 0.0210951368287449,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "raw",
+   "metric": "age_mean",
+   "pilot": 12.5,
+   "formal": 12.5,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "raw",
+   "metric": "age_sd",
+   "pilot": 4.153311931459037,
+   "formal": 4.153311931459037,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "raw",
+   "metric": "age_max",
+   "pilot": 20.0,
+   "formal": 20.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "raw",
+   "metric": "completed",
+   "pilot": 100,
+   "formal": 100,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "raw",
+   "metric": "discarded",
+   "pilot": 0,
+   "formal": 0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "raw",
+   "metric": "pos_rms",
+   "pilot": 15.740939609991557,
+   "formal": 15.740939609991557,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "raw",
+   "metric": "pos_max",
+   "pilot": 37.491615070926855,
+   "formal": 37.491615070926855,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "raw",
+   "metric": "pos_mean",
+   "pilot": -12.489714568362235,
+   "formal": -12.489714568362235,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "raw",
+   "metric": "vel_rms",
+   "pilot": 0.05416245493374427,
+   "formal": 0.05416245493374427,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "raw",
+   "metric": "tau_rms",
+   "pilot": 0.14333382620004503,
+   "formal": 0.14333382620004503,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "raw",
+   "metric": "tau_max",
+   "pilot": 0.34260935636962264,
+   "formal": 0.34260935636962264,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "raw",
+   "metric": "tau_mean",
+   "pilot": 0.1128138453371993,
+   "formal": 0.1128138453371993,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "raw",
+   "metric": "eP_rms",
+   "pilot": 0.141668456489924,
+   "formal": 0.141668456489924,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "raw",
+   "metric": "eD_rms",
+   "pilot": 0.021664981973497706,
+   "formal": 0.021664981973497706,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "nominal",
+   "metric": "age_mean",
+   "pilot": 12.5,
+   "formal": 12.5,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "nominal",
+   "metric": "age_sd",
+   "pilot": 4.153311931459037,
+   "formal": 4.153311931459037,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "nominal",
+   "metric": "age_max",
+   "pilot": 20.0,
+   "formal": 20.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "nominal",
+   "metric": "completed",
+   "pilot": 100,
+   "formal": 100,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "nominal",
+   "metric": "discarded",
+   "pilot": 0,
+   "formal": 0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "nominal",
+   "metric": "pos_rms",
+   "pilot": 3.61409421243427,
+   "formal": 3.61409421243427,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "nominal",
+   "metric": "pos_max",
+   "pilot": 5.856699372439489,
+   "formal": 5.856699372439489,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "nominal",
+   "metric": "pos_mean",
+   "pilot": 1.7907037267313721,
+   "formal": 1.7907037267313721,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "nominal",
+   "metric": "vel_rms",
+   "pilot": 0.05416245493374427,
+   "formal": 0.05416245493374427,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "nominal",
+   "metric": "tau_rms",
+   "pilot": 0.041308656165281905,
+   "formal": 0.041308656165281905,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "nominal",
+   "metric": "tau_max",
+   "pilot": 0.08641386658734018,
+   "formal": 0.08641386658734018,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "nominal",
+   "metric": "tau_mean",
+   "pilot": -0.01570991931864317,
+   "formal": -0.01570991931864317,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "nominal",
+   "metric": "eP_rms",
+   "pilot": 0.03252684791190843,
+   "formal": 0.03252684791190843,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "nominal",
+   "metric": "eD_rms",
+   "pilot": 0.021664981973497706,
+   "formal": 0.021664981973497706,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "timestamp",
+   "metric": "age_mean",
+   "pilot": 12.5,
+   "formal": 12.5,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "timestamp",
+   "metric": "age_sd",
+   "pilot": 4.153311931459037,
+   "formal": 4.153311931459037,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "timestamp",
+   "metric": "age_max",
+   "pilot": 20.0,
+   "formal": 20.0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "timestamp",
+   "metric": "completed",
+   "pilot": 100,
+   "formal": 100,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "timestamp",
+   "metric": "discarded",
+   "pilot": 0,
+   "formal": 0,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "timestamp",
+   "metric": "pos_rms",
+   "pilot": 0.41985813090764657,
+   "formal": 0.41985813090764657,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "timestamp",
+   "metric": "pos_max",
+   "pilot": 1.1639699399418753,
+   "formal": 1.1639699399418753,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "timestamp",
+   "metric": "pos_mean",
+   "pilot": -0.007694496328813333,
+   "formal": -0.007694496328813333,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "timestamp",
+   "metric": "vel_rms",
+   "pilot": 0.05416245493374427,
+   "formal": 0.05416245493374427,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "timestamp",
+   "metric": "tau_rms",
+   "pilot": 0.025354595824235788,
+   "formal": 0.025354595824235788,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "timestamp",
+   "metric": "tau_max",
+   "pilot": 0.05680366187779107,
+   "formal": 0.05680366187779107,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "timestamp",
+   "metric": "tau_mean",
+   "pilot": 0.0004756646888985028,
+   "formal": 0.0004756646888985028,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "timestamp",
+   "metric": "eP_rms",
+   "pilot": 0.003778723178168819,
+   "formal": 0.003778723178168819,
+   "rel_dev": 0.0,
+   "ok": true
+  },
+  {
+   "id": "III-100-alt5-11",
+   "method": "timestamp",
+   "metric": "eD_rms",
+   "pilot": 0.021664981973497706,
+   "formal": 0.021664981973497706,
+   "rel_dev": 0.0,
+   "ok": true
+  }
+ ]
+}

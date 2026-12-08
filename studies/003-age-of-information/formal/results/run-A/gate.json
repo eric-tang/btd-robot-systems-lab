@@ -1,0 +1,8 @@
+{
+ "releases": 2000,
+ "qref_bitwise": true,
+ "tau_bitwise": true,
+ "tau_max_abs_diff": 0.0,
+ "zero_delay_pipeline_bitwise": true,
+ "passed": true
+}

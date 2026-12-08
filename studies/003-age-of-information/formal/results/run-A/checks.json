@@ -1,0 +1,2212 @@
+{
+ "all_passed": true,
+ "failed": [],
+ "checks": {
+  "structure/I-1k-d0": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d0": {
+   "W": true,
+   "all": true,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "J1": true,
+   "J2": true,
+   "J3": true,
+   "J4": true,
+   "PP1-before": true,
+   "PP1-after": true
+  },
+  "identity/I-1k-d0/raw": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "structure/I-1k-d4": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d4": {
+   "W": true,
+   "all": true,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "J1": true,
+   "J2": true,
+   "J3": true,
+   "J4": true,
+   "PP1-before": true,
+   "PP1-after": true
+  },
+  "identity/I-1k-d4/raw": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "structure/II-100-fifo-s80": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s80": {
+   "W": true,
+   "all": true,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "J1": true,
+   "J2": true,
+   "J3": true,
+   "J4": true,
+   "PP1-before": true,
+   "PP1-after": true
+  },
+  "identity/II-100-fifo-s80/raw": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "structure/II-200-fifo-s80": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-200-fifo-s80": {
+   "W": true,
+   "all": true,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "J1": true,
+   "J2": true,
+   "J3": true,
+   "J4": true,
+   "PP1-before": true,
+   "PP1-after": true
+  },
+  "identity/II-200-fifo-s80/raw": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "structure/II-200-latest-s80": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s80": {
+   "W": true,
+   "all": true,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "J1": true,
+   "J2": true,
+   "J3": true,
+   "J4": true,
+   "PP1-before": true,
+   "PP1-after": true
+  },
+  "identity/II-200-latest-s80/raw": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "structure/II-100-fifo-s79": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s79": {
+   "W": true,
+   "all": true,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "J1": true,
+   "J2": true,
+   "J3": true,
+   "J4": true,
+   "PP1-before": true,
+   "PP1-after": true
+  },
+  "identity/II-100-fifo-s79/raw": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "structure/II-200-latest-s79": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s79": {
+   "W": true,
+   "all": true,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "J1": true,
+   "J2": true,
+   "J3": true,
+   "J4": true,
+   "PP1-before": true,
+   "PP1-after": true
+  },
+  "identity/II-200-latest-s79/raw": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "structure/III-100-d8": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d8": {
+   "W": true,
+   "all": true,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "J1": true,
+   "J2": true,
+   "J3": true,
+   "J4": true,
+   "PP1-before": true,
+   "PP1-after": true
+  },
+  "identity/III-100-d8/raw": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "identity/III-100-d8/nominal": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "identity/III-100-d8/timestamp": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "structure/III-100-alt5-11": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt5-11": {
+   "W": true,
+   "all": true,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "J1": true,
+   "J2": true,
+   "J3": true,
+   "J4": true,
+   "PP1-before": true,
+   "PP1-after": true
+  },
+  "identity/III-100-alt5-11/raw": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "identity/III-100-alt5-11/nominal": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "identity/III-100-alt5-11/timestamp": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "structure/III-100-d11": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d11": {
+   "W": true,
+   "all": true,
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "J1": true,
+   "J2": true,
+   "J3": true,
+   "J4": true,
+   "PP1-before": true,
+   "PP1-after": true
+  },
+  "identity/III-100-d11/raw": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "identity/III-100-d11/nominal": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "identity/III-100-d11/timestamp": {
+   "per_sample_ok": true,
+   "squared_ok": true,
+   "P1_squared_ok": true,
+   "P2_squared_ok": true,
+   "P3_squared_ok": true,
+   "P4_squared_ok": true,
+   "J1_squared_ok": true,
+   "J2_squared_ok": true,
+   "J3_squared_ok": true,
+   "J4_squared_ok": true,
+   "PP1-before_squared_ok": true,
+   "PP1-after_squared_ok": true
+  },
+  "equivalence": {
+   "fifo100_s80_vs_d8_delivery_timeline": true,
+   "fifo100_s80_vs_d8_receiver_held_capture": true,
+   "fifo100_s80_vs_d8_raw_tau_bitwise": true,
+   "d0_aligned_tau_equals_fresh_bitwise": true,
+   "III-100-d8/eD_identical_across_methods": true,
+   "III-100-alt5-11/eD_identical_across_methods": true,
+   "III-100-d11/eD_identical_across_methods": true,
+   "III-100-d8/nominal_equals_timestamp_bitwise": true
+  },
+  "structure/I-1k-d0/rx_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d0/rx_first": {
+   "W": true
+  },
+  "structure/I-1k-d0/start_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d0/start_first": {
+   "W": true
+  },
+  "structure/I-1k-d4/rx_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d4/rx_first": {
+   "W": true
+  },
+  "structure/I-1k-d4/start_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d4/start_first": {
+   "W": true
+  },
+  "structure/II-100-fifo-s80/rx_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s80/rx_first": {
+   "W": true
+  },
+  "structure/II-100-fifo-s80/start_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s80/start_first": {
+   "W": true
+  },
+  "structure/II-200-fifo-s80/rx_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-200-fifo-s80/rx_first": {
+   "W": true
+  },
+  "structure/II-200-fifo-s80/start_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-200-fifo-s80/start_first": {
+   "W": true
+  },
+  "structure/II-200-latest-s80/rx_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s80/rx_first": {
+   "W": true
+  },
+  "structure/II-200-latest-s80/start_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s80/start_first": {
+   "W": true
+  },
+  "structure/II-100-fifo-s79/rx_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s79/rx_first": {
+   "W": true
+  },
+  "structure/II-100-fifo-s79/start_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s79/start_first": {
+   "W": true
+  },
+  "structure/II-200-latest-s79/rx_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s79/rx_first": {
+   "W": true
+  },
+  "structure/II-200-latest-s79/start_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s79/start_first": {
+   "W": true
+  },
+  "structure/III-100-d8/rx_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d8/rx_first": {
+   "W": true
+  },
+  "structure/III-100-d8/start_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d8/start_first": {
+   "W": true
+  },
+  "structure/III-100-alt5-11/rx_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt5-11/rx_first": {
+   "W": true
+  },
+  "structure/III-100-alt5-11/start_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt5-11/start_first": {
+   "W": true
+  },
+  "structure/III-100-d11/rx_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d11/rx_first": {
+   "W": true
+  },
+  "structure/III-100-d11/start_first": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d11/start_first": {
+   "W": true
+  },
+  "structure/III-100-alt11-5": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt11-5": {
+   "W": true
+  },
+  "structure/I-1k-d0/offset1": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d0/offset1": {
+   "W": true
+  },
+  "structure/I-1k-d0/offset2": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d0/offset2": {
+   "W": true
+  },
+  "structure/I-1k-d0/offset3": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d0/offset3": {
+   "W": true
+  },
+  "structure/I-1k-d0/offset4": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d0/offset4": {
+   "W": true
+  },
+  "structure/I-1k-d0/offset5": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d0/offset5": {
+   "W": true
+  },
+  "structure/I-1k-d0/offset6": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d0/offset6": {
+   "W": true
+  },
+  "structure/I-1k-d0/offset7": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d0/offset7": {
+   "W": true
+  },
+  "structure/I-1k-d0/offset8": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d0/offset8": {
+   "W": true
+  },
+  "structure/I-1k-d0/offset9": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d0/offset9": {
+   "W": true
+  },
+  "structure/I-1k-d0/offset20": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d0/offset20": {
+   "W": true
+  },
+  "structure/I-1k-d0/offset25": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d0/offset25": {
+   "W": true
+  },
+  "structure/I-1k-d4/offset1": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d4/offset1": {
+   "W": true
+  },
+  "structure/I-1k-d4/offset2": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d4/offset2": {
+   "W": true
+  },
+  "structure/I-1k-d4/offset3": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d4/offset3": {
+   "W": true
+  },
+  "structure/I-1k-d4/offset4": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d4/offset4": {
+   "W": true
+  },
+  "structure/I-1k-d4/offset5": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d4/offset5": {
+   "W": true
+  },
+  "structure/I-1k-d4/offset6": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d4/offset6": {
+   "W": true
+  },
+  "structure/I-1k-d4/offset7": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d4/offset7": {
+   "W": true
+  },
+  "structure/I-1k-d4/offset8": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d4/offset8": {
+   "W": true
+  },
+  "structure/I-1k-d4/offset9": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d4/offset9": {
+   "W": true
+  },
+  "structure/I-1k-d4/offset20": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d4/offset20": {
+   "W": true
+  },
+  "structure/I-1k-d4/offset25": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/I-1k-d4/offset25": {
+   "W": true
+  },
+  "structure/II-100-fifo-s80/offset1": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s80/offset1": {
+   "W": true
+  },
+  "structure/II-100-fifo-s80/offset2": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s80/offset2": {
+   "W": true
+  },
+  "structure/II-100-fifo-s80/offset3": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s80/offset3": {
+   "W": true
+  },
+  "structure/II-100-fifo-s80/offset4": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s80/offset4": {
+   "W": true
+  },
+  "structure/II-100-fifo-s80/offset5": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s80/offset5": {
+   "W": true
+  },
+  "structure/II-100-fifo-s80/offset6": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s80/offset6": {
+   "W": true
+  },
+  "structure/II-100-fifo-s80/offset7": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s80/offset7": {
+   "W": true
+  },
+  "structure/II-100-fifo-s80/offset8": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s80/offset8": {
+   "W": true
+  },
+  "structure/II-100-fifo-s80/offset9": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s80/offset9": {
+   "W": true
+  },
+  "structure/II-100-fifo-s80/offset20": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s80/offset20": {
+   "W": true
+  },
+  "structure/II-100-fifo-s80/offset25": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s80/offset25": {
+   "W": true
+  },
+  "structure/II-200-fifo-s80/offset1": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-200-fifo-s80/offset1": {
+   "W": true
+  },
+  "structure/II-200-fifo-s80/offset2": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-200-fifo-s80/offset2": {
+   "W": true
+  },
+  "structure/II-200-fifo-s80/offset3": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-200-fifo-s80/offset3": {
+   "W": true
+  },
+  "structure/II-200-fifo-s80/offset4": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-200-fifo-s80/offset4": {
+   "W": true
+  },
+  "structure/II-200-fifo-s80/offset5": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-200-fifo-s80/offset5": {
+   "W": true
+  },
+  "structure/II-200-fifo-s80/offset6": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-200-fifo-s80/offset6": {
+   "W": true
+  },
+  "structure/II-200-fifo-s80/offset7": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-200-fifo-s80/offset7": {
+   "W": true
+  },
+  "structure/II-200-fifo-s80/offset8": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-200-fifo-s80/offset8": {
+   "W": true
+  },
+  "structure/II-200-fifo-s80/offset9": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-200-fifo-s80/offset9": {
+   "W": true
+  },
+  "structure/II-200-fifo-s80/offset20": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-200-fifo-s80/offset20": {
+   "W": true
+  },
+  "structure/II-200-fifo-s80/offset25": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-200-fifo-s80/offset25": {
+   "W": true
+  },
+  "structure/II-200-latest-s80/offset1": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s80/offset1": {
+   "W": true
+  },
+  "structure/II-200-latest-s80/offset2": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s80/offset2": {
+   "W": true
+  },
+  "structure/II-200-latest-s80/offset3": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s80/offset3": {
+   "W": true
+  },
+  "structure/II-200-latest-s80/offset4": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s80/offset4": {
+   "W": true
+  },
+  "structure/II-200-latest-s80/offset5": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s80/offset5": {
+   "W": true
+  },
+  "structure/II-200-latest-s80/offset6": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s80/offset6": {
+   "W": true
+  },
+  "structure/II-200-latest-s80/offset7": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s80/offset7": {
+   "W": true
+  },
+  "structure/II-200-latest-s80/offset8": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s80/offset8": {
+   "W": true
+  },
+  "structure/II-200-latest-s80/offset9": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s80/offset9": {
+   "W": true
+  },
+  "structure/II-200-latest-s80/offset20": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s80/offset20": {
+   "W": true
+  },
+  "structure/II-200-latest-s80/offset25": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s80/offset25": {
+   "W": true
+  },
+  "structure/II-100-fifo-s79/offset1": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s79/offset1": {
+   "W": true
+  },
+  "structure/II-100-fifo-s79/offset2": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s79/offset2": {
+   "W": true
+  },
+  "structure/II-100-fifo-s79/offset3": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s79/offset3": {
+   "W": true
+  },
+  "structure/II-100-fifo-s79/offset4": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s79/offset4": {
+   "W": true
+  },
+  "structure/II-100-fifo-s79/offset5": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s79/offset5": {
+   "W": true
+  },
+  "structure/II-100-fifo-s79/offset6": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s79/offset6": {
+   "W": true
+  },
+  "structure/II-100-fifo-s79/offset7": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s79/offset7": {
+   "W": true
+  },
+  "structure/II-100-fifo-s79/offset8": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s79/offset8": {
+   "W": true
+  },
+  "structure/II-100-fifo-s79/offset9": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s79/offset9": {
+   "W": true
+  },
+  "structure/II-100-fifo-s79/offset20": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s79/offset20": {
+   "W": true
+  },
+  "structure/II-100-fifo-s79/offset25": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true
+  },
+  "conservation/II-100-fifo-s79/offset25": {
+   "W": true
+  },
+  "structure/II-200-latest-s79/offset1": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s79/offset1": {
+   "W": true
+  },
+  "structure/II-200-latest-s79/offset2": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s79/offset2": {
+   "W": true
+  },
+  "structure/II-200-latest-s79/offset3": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s79/offset3": {
+   "W": true
+  },
+  "structure/II-200-latest-s79/offset4": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s79/offset4": {
+   "W": true
+  },
+  "structure/II-200-latest-s79/offset5": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s79/offset5": {
+   "W": true
+  },
+  "structure/II-200-latest-s79/offset6": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s79/offset6": {
+   "W": true
+  },
+  "structure/II-200-latest-s79/offset7": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s79/offset7": {
+   "W": true
+  },
+  "structure/II-200-latest-s79/offset8": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s79/offset8": {
+   "W": true
+  },
+  "structure/II-200-latest-s79/offset9": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s79/offset9": {
+   "W": true
+  },
+  "structure/II-200-latest-s79/offset20": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s79/offset20": {
+   "W": true
+  },
+  "structure/II-200-latest-s79/offset25": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true,
+   "no_preemption": true,
+   "started_never_discarded": true,
+   "latest_waiting_le_1": true
+  },
+  "conservation/II-200-latest-s79/offset25": {
+   "W": true
+  },
+  "structure/III-100-d8/offset1": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d8/offset1": {
+   "W": true
+  },
+  "structure/III-100-d8/offset2": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d8/offset2": {
+   "W": true
+  },
+  "structure/III-100-d8/offset3": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d8/offset3": {
+   "W": true
+  },
+  "structure/III-100-d8/offset4": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d8/offset4": {
+   "W": true
+  },
+  "structure/III-100-d8/offset5": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d8/offset5": {
+   "W": true
+  },
+  "structure/III-100-d8/offset6": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d8/offset6": {
+   "W": true
+  },
+  "structure/III-100-d8/offset7": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d8/offset7": {
+   "W": true
+  },
+  "structure/III-100-d8/offset8": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d8/offset8": {
+   "W": true
+  },
+  "structure/III-100-d8/offset9": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d8/offset9": {
+   "W": true
+  },
+  "structure/III-100-d8/offset20": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d8/offset20": {
+   "W": true
+  },
+  "structure/III-100-d8/offset25": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d8/offset25": {
+   "W": true
+  },
+  "structure/III-100-alt5-11/offset1": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt5-11/offset1": {
+   "W": true
+  },
+  "structure/III-100-alt5-11/offset2": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt5-11/offset2": {
+   "W": true
+  },
+  "structure/III-100-alt5-11/offset3": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt5-11/offset3": {
+   "W": true
+  },
+  "structure/III-100-alt5-11/offset4": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt5-11/offset4": {
+   "W": true
+  },
+  "structure/III-100-alt5-11/offset5": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt5-11/offset5": {
+   "W": true
+  },
+  "structure/III-100-alt5-11/offset6": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt5-11/offset6": {
+   "W": true
+  },
+  "structure/III-100-alt5-11/offset7": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt5-11/offset7": {
+   "W": true
+  },
+  "structure/III-100-alt5-11/offset8": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt5-11/offset8": {
+   "W": true
+  },
+  "structure/III-100-alt5-11/offset9": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt5-11/offset9": {
+   "W": true
+  },
+  "structure/III-100-alt5-11/offset20": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt5-11/offset20": {
+   "W": true
+  },
+  "structure/III-100-alt5-11/offset25": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-alt5-11/offset25": {
+   "W": true
+  },
+  "structure/III-100-d11/offset1": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d11/offset1": {
+   "W": true
+  },
+  "structure/III-100-d11/offset2": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d11/offset2": {
+   "W": true
+  },
+  "structure/III-100-d11/offset3": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d11/offset3": {
+   "W": true
+  },
+  "structure/III-100-d11/offset4": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d11/offset4": {
+   "W": true
+  },
+  "structure/III-100-d11/offset5": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d11/offset5": {
+   "W": true
+  },
+  "structure/III-100-d11/offset6": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d11/offset6": {
+   "W": true
+  },
+  "structure/III-100-d11/offset7": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d11/offset7": {
+   "W": true
+  },
+  "structure/III-100-d11/offset8": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d11/offset8": {
+   "W": true
+  },
+  "structure/III-100-d11/offset9": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d11/offset9": {
+   "W": true
+  },
+  "structure/III-100-d11/offset20": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d11/offset20": {
+   "W": true
+  },
+  "structure/III-100-d11/offset25": {
+   "causal_capture_le_arrival": true,
+   "causal_capture_le_start": true,
+   "causal_start_le_arrival": true,
+   "causal_arrival_le_first_use": true,
+   "no_future_samples": true,
+   "in_order_delivery": true,
+   "held_valid_in_window": true
+  },
+  "conservation/III-100-d11/offset25": {
+   "W": true
+  },
+  "predictions_schedule_exact": true,
+  "pilot_reproduction": true
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "run_a": "run-A",
+ "run_b": "run-B",
+ "files_a": 39,
+ "files_b": 39,
+ "same_file_set": true,
+ "mismatched_bytes": [],
+ "bad_checksum": [],
+ "unlisted_files": [],
+ "metadata_differences": [
+  "branch",
+  "command",
+  "finished_utc",
+  "started_utc"
+ ],
+ "metadata_required_same": {
+  "commit": true,
+  "protocol_sha256": true,
+  "predictions_sha256": true,
+  "inputs": true,
+  "tree_clean_at_start": true
+ },
+ "byte_identical_numerical_outputs": true,
+ "passed": true
+}
