@@ -1,0 +1,29 @@
+{
+ "protocol": "PROTOCOL.md v1.0",
+ "label": "synthetic: simulated SO-101, ideal bearings, synthetic delivery schedules",
+ "model_revision": "3abca2e302625cec9429c49806121ea2855cef81",
+ "pilot_commit": "289a43f2789c6bf4ea78930ed385f7f106b230df",
+ "pilot_baseline_trace_sha256": "3d17c73808335e8132033732e2381afb905cf49bbc56ebad7bd98df675f6ac3e",
+ "run_ms": [0, 12000],
+ "scored_start_ms": 1000,
+ "scored_segments": ["rest", "single-elbow", "shoulder-dominant", "wrist-dominant", "target-centred", "matched-A", "matched-B"],
+ "moving_segments": ["single-elbow", "shoulder-dominant", "wrist-dominant", "target-centred", "matched-A", "matched-B"],
+ "joint_order": ["shoulder_lift", "elbow_flex", "wrist_flex"],
+ "A_cases_ms": {"fresh": [0, 0, 0], "uniform": [5, 5, 5], "mixed": [0, 5, 10], "reversed": [10, 5, 0], "older": [10, 10, 10]},
+ "equal_mean_cases": ["uniform", "mixed", "reversed"],
+ "deliveries_ms": {"sync": [0, 0, 0], "mixed": [0, 5, 10], "reversed": [10, 5, 0]},
+ "selections": ["latest", "common", "exposure"],
+ "camera": {"frame_hz": 30, "delay_ms": 20, "exposure": "ideal, instantaneous"},
+ "consumer": {"hz": 10, "primary_phase_ms": 0},
+ "mechanism": {"segments": ["matched-A", "matched-B"],
+               "pairs": [["sync", "latest"], ["mixed", "latest"], ["mixed", "common"], ["reversed", "latest"], ["reversed", "common"]],
+               "handoff_expectations_matched_A_rms_mm": {"mixed latest": 0.80, "mixed common": 2.08, "reversed latest": 4.29}},
+ "sensitivity": {"phase_ms": [50],
+                 "irregular": {"camera_delays_ms": [16, 20, 24], "phases_ms": [18, 88], "compare_with_constant_ms": 20}},
+ "tolerances": {
+  "exposure_floor_mark_mm": 1e-3,
+  "exact_exposure_reconstruction_m": 1e-9,
+  "plan_model_flag_relative": 0.10,
+  "joint_distance_off_path_factor": 10
+ }
+}

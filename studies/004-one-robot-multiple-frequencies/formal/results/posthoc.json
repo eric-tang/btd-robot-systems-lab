@@ -1,0 +1,40 @@
+{
+ "label": "post-hoc analyses (amendment A2), not preregistered; replay of the frozen trace",
+ "prediction_flags": {
+  "cells": 1204,
+  "flags": 82,
+  "flags_with_plan_below_1e-3": 82,
+  "flags_max_plan_value": 1.9947734400084e-06,
+  "cells_with_plan_at_least_1e-3": 680,
+  "max_relative_deviation_where_plan_at_least_1e-3": {
+   "cell": "/sensitivity_irregular/18/constant/reversed/latest/target-centred/B_mm",
+   "plan": 0.14901823066587716,
+   "result": 0.14998076130233928,
+   "relative": 0.006459146858482508,
+   "flag": false
+  },
+  "structural_null_cells": 524,
+  "structural_null_measured_max_by_metric": {
+   "pos_mm": 2.601831367429532e-05,
+   "ori_mrad": 0.006505334203482152,
+   "A_pos_mm": 2.6046929806157206e-05,
+   "A_ori_mrad": 0.0262111001596074,
+   "B_mm": 0.005111915527375954
+  }
+ },
+ "target_centred_residual": {
+  "aim_error_max_mrad": {
+   "measured": 0.7145570588466778,
+   "plan": 3.144335244716372e-10
+  },
+  "range_span_mm": {
+   "measured": 0.03609926675401942,
+   "plan": 1.0857981180834031e-10
+  },
+  "sync_latest_B_rms_mm": 0.001737983813450584,
+  "aim_change_model_rms_mm": 0.0017354244719456214,
+  "max_abs_difference_mm": 9.954198876890122e-05,
+  "correlation": 0.9997242090157289,
+  "releases": 15
+ }
+}

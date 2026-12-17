@@ -1,0 +1,13 @@
+# ROS 2 Jazzy tf2 for the Study 004 companion (RoboStack, user space, no system install).
+# Exact build used: environment.lock.txt (micromamba env export --explicit).
+name: ros2-jazzy
+channels:
+  - conda-forge
+  - robostack-jazzy
+dependencies:
+  - ros-jazzy-tf2-ros-py
+  - ros-jazzy-tf2-py
+  - ros-jazzy-rclpy
+  - ros-jazzy-geometry-msgs
+  - numpy
+  - pytest

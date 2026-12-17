@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="584" viewBox="0 0 660 584" role="img" aria-labelledby="fig1t fig1d" font-family="Arial, Liberation Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="fig1t">Three joints, three measurement times</title><desc id="fig1d">The simulated arm moves its camera left. At 7,800 ms the latest shoulder, elbow and wrist samples are from 7,800, 7,795 and 7,790 ms. All three histories reach 7,790 ms.</desc>
+<rect x="0" y="0" width="660" height="584" rx="0" fill="#ffffff" stroke="none" stroke-width="1" />
+<path d="M33 306 630 306" fill="none" stroke="#455c6c" stroke-width="2" />
+<path d="M42 307 35 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M55 307 48 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M68 307 61 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M81 307 74 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M94 307 87 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M107 307 100 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M120 307 113 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M133 307 126 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M146 307 139 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M159 307 152 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M172 307 165 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M185 307 178 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M198 307 191 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M211 307 204 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M224 307 217 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M237 307 230 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M250 307 243 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M263 307 256 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M276 307 269 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M289 307 282 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M302 307 295 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M315 307 308 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M328 307 321 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M341 307 334 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M354 307 347 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M367 307 360 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M380 307 373 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M393 307 386 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M406 307 399 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M419 307 412 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M432 307 425 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M445 307 438 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M458 307 451 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M471 307 464 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M484 307 477 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M497 307 490 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M510 307 503 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M523 307 516 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M536 307 529 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M549 307 542 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M562 307 555 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M575 307 568 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M588 307 581 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M601 307 594 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M614 307 607 314" fill="none" stroke="#bdcad1" stroke-width="1.25" />
+<path d="M183 299H314V305H183Z" fill="#e3eaee" stroke="#1d3040" stroke-width="2" />
+<path d="M199 298L206 264L218 252H276L286 265L293 298Z" fill="#f2f6fa" stroke="#1d3040" stroke-width="2.3" />
+<rect x="211" y="246" width="70" height="14" rx="2" fill="#cddae3" stroke="#1d3040" stroke-width="2" />
+<rect x="216" y="261" width="61" height="8" rx="1" fill="#ffffff" stroke="#1d3040" stroke-width="1.8" />
+<rect x="219" y="274" width="54" height="23" rx="2" fill="#e3eaee" stroke="#455c6c" stroke-width="1.6" />
+<path d="M228 281 228 290" fill="none" stroke="#455c6c" stroke-width="2" />
+<path d="M236 281 236 290" fill="none" stroke="#455c6c" stroke-width="2" />
+<path d="M244 281 244 290" fill="none" stroke="#455c6c" stroke-width="2" />
+<path d="M252 281 252 290" fill="none" stroke="#455c6c" stroke-width="2" />
+<path d="M260 281 260 290" fill="none" stroke="#455c6c" stroke-width="2" />
+<path d="M268 281 268 290" fill="none" stroke="#455c6c" stroke-width="2" />
+<g transform="translate(246.389 241.104) rotate(-60.713)" >
+<rect x="0" y="-20.5" width="64.629" height="41" rx="5" fill="#d6e1e9" stroke="#1d3040" stroke-width="2.5" />
+<rect x="0" y="-20.5" width="64.629" height="36" rx="5" fill="#eff4f7" stroke="#1d3040" stroke-width="1.8" />
+</g>
+<g transform="translate(278.004 184.736) rotate(-141.339)" >
+<rect x="0" y="-14" width="120.64" height="28" rx="5" fill="#d6e1e9" stroke="#1d3040" stroke-width="2.5" />
+<rect x="0" y="-14" width="120.64" height="23" rx="5" fill="#eff4f7" stroke="#1d3040" stroke-width="1.8" />
+<rect x="23" y="-9" width="74.64" height="14" rx="5" fill="#ffffff" stroke="#455c6c" stroke-width="1.2" />
+<path d="M31 -2 89.64 -2" fill="none" stroke="#bdcad1" stroke-width="2" />
+<circle cx="16" cy="-2" r="2.5" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="104.64" cy="-2" r="2.5" fill="#455c6c" stroke="none" stroke-width="1" />
+</g>
+<g transform="translate(183.801 109.371) rotate(-21.042)" >
+<rect x="0" y="-13" width="140.4" height="26" rx="5" fill="#d6e1e9" stroke="#1d3040" stroke-width="2.5" />
+<rect x="0" y="-13" width="140.4" height="21" rx="5" fill="#eff4f7" stroke="#1d3040" stroke-width="1.8" />
+<rect x="23" y="-8" width="94.4" height="12" rx="5" fill="#ffffff" stroke="#455c6c" stroke-width="1.2" />
+<path d="M31 -2 109.4 -2" fill="none" stroke="#bdcad1" stroke-width="2" />
+<circle cx="16" cy="-2" r="2.5" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="124.4" cy="-2" r="2.5" fill="#455c6c" stroke="none" stroke-width="1" />
+</g>
+<g transform="translate(314.839 58.96) rotate(42.776)" >
+<rect x="0" y="-12" width="63.544" height="24" rx="5" fill="#d6e1e9" stroke="#1d3040" stroke-width="2.5" />
+<rect x="0" y="-12" width="63.544" height="19" rx="5" fill="#eff4f7" stroke="#1d3040" stroke-width="1.8" />
+</g>
+<g transform="translate(361.481 102.115) rotate(-2.91)" >
+<rect x="0" y="-9" width="79.051" height="18" rx="5" fill="#d6e1e9" stroke="#1d3040" stroke-width="2.5" />
+<rect x="0" y="-9" width="79.051" height="13" rx="5" fill="#eff4f7" stroke="#1d3040" stroke-width="1.8" />
+</g>
+<circle cx="278.004" cy="184.736" r="19" fill="#ffffff" stroke="#1d3040" stroke-width="2.7" />
+<circle cx="278.004" cy="184.736" r="14" fill="#e3eaee" stroke="#455c6c" stroke-width="1.4" />
+<circle cx="288.004" cy="184.736" r="1.6" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="278.004" cy="194.736" r="1.6" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="268.004" cy="184.736" r="1.6" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="278.004" cy="174.736" r="1.6" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="278.004" cy="184.736" r="5" fill="#165fa8" stroke="none" stroke-width="1" />
+<circle cx="183.801" cy="109.371" r="19" fill="#ffffff" stroke="#1d3040" stroke-width="2.7" />
+<circle cx="183.801" cy="109.371" r="14" fill="#e3eaee" stroke="#455c6c" stroke-width="1.4" />
+<circle cx="193.801" cy="109.371" r="1.6" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="183.801" cy="119.371" r="1.6" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="173.801" cy="109.371" r="1.6" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="183.801" cy="99.371" r="1.6" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="183.801" cy="109.371" r="5" fill="#165fa8" stroke="none" stroke-width="1" />
+<circle cx="314.839" cy="58.96" r="19" fill="#ffffff" stroke="#1d3040" stroke-width="2.7" />
+<circle cx="314.839" cy="58.96" r="14" fill="#e3eaee" stroke="#455c6c" stroke-width="1.4" />
+<circle cx="324.839" cy="58.96" r="1.6" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="314.839" cy="68.96" r="1.6" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="304.839" cy="58.96" r="1.6" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="314.839" cy="48.96" r="1.6" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="314.839" cy="58.96" r="5" fill="#165fa8" stroke="none" stroke-width="1" />
+<circle cx="361.481" cy="102.115" r="12" fill="#ffffff" stroke="#1d3040" stroke-width="2.2" />
+<circle cx="361.481" cy="102.115" r="6" fill="#e3eaee" stroke="#455c6c" stroke-width="1.5" />
+<g transform="translate(440.43 98.102) rotate(14) scale(1.04)" >
+<rect x="-21" y="-16" width="42" height="25" rx="4" fill="#ffffff" stroke="#1d3040" stroke-width="2.4" />
+<rect x="-13" y="9" width="26" height="6" rx="1" fill="#1d3040" stroke="none" stroke-width="1" />
+<rect x="-10" y="15" width="20" height="5" rx="1" fill="#ffffff" stroke="#1d3040" stroke-width="2" />
+<rect x="-16" y="-11" width="19" height="5" rx="1" fill="#e3eaee" stroke="none" stroke-width="1" />
+<circle cx="12" cy="-7" r="2.4" fill="#1d3040" stroke="none" stroke-width="1" />
+<path d="M-13 -1 -13 3" fill="none" stroke="#1d3040" stroke-width="1.4" />
+<path d="M-7 -1 -7 3" fill="none" stroke="#1d3040" stroke-width="1.4" />
+<path d="M-1 -1 -1 3" fill="none" stroke="#1d3040" stroke-width="1.4" />
+</g>
+<path d="M160.801 107.371 131.901 75 103 75" fill="none" stroke="#536572" stroke-width="1.55" />
+<text x="38" y="81" text-anchor="start" font-size="22" font-weight="400" fill="#1d3040" >Elbow</text>
+<path d="M337.839 57.96 375.92 36 414 36" fill="none" stroke="#536572" stroke-width="1.55" />
+<text x="424" y="42" text-anchor="start" font-size="22" font-weight="400" fill="#1d3040" >Wrist</text>
+<path d="M247.004 192.736 190.802 224 134.6 224" fill="none" stroke="#536572" stroke-width="1.55" />
+<text x="36" y="230" text-anchor="start" font-size="22" font-weight="400" fill="#1d3040" >Shoulder</text>
+<path d="M464.43 99.102 487.215 94 510 94" fill="none" stroke="#536572" stroke-width="1.55" />
+<text x="520" y="100" text-anchor="start" font-size="22" font-weight="400" fill="#1d3040" >Camera</text>
+<path d="M469.43 148 409.43 148" fill="none" stroke="#165fa8" stroke-width="2.6" />
+<g transform="translate(409.43 148) rotate(180)" >
+<path d="M0 0 L-11.6 -5.52 L-11.6 5.52 Z" fill="#165fa8" stroke="#165fa8" stroke-width="1" />
+</g>
+<text x="481.43" y="155" text-anchor="start" font-size="20" font-weight="400" fill="#165fa8" >Sweep</text>
+<circle cx="518" cy="306" r="9" fill="#ffffff" stroke="#1d3040" stroke-width="2" />
+<path d="M505 306 531 306" fill="none" stroke="#1d3040" stroke-width="2" />
+<path d="M518 293 518 319" fill="none" stroke="#1d3040" stroke-width="2" />
+<text x="543" y="289" text-anchor="start" font-size="20" font-weight="400" fill="#1d3040" >Mark</text>
+<path d="M531 285 523 291" fill="none" stroke="#455c6c" stroke-width="1.4" />
+<text x="208" y="362" text-anchor="middle" font-size="21" font-weight="700" fill="#1d3040" >7,790</text>
+<text x="398" y="362" text-anchor="middle" font-size="21" font-weight="700" fill="#1d3040" >7,795</text>
+<text x="588" y="362" text-anchor="middle" font-size="21" font-weight="700" fill="#1d3040" >7,800</text>
+<text x="30" y="362" text-anchor="start" font-size="20" font-weight="400" fill="#536572" >Time (ms)</text>
+<rect x="196" y="375" width="24" height="136" rx="9" fill="#fceee5" stroke="none" stroke-width="1" />
+<path d="M398 376 398 509" fill="none" stroke="#e3eaee" stroke-width="1.6" stroke-dasharray="4 5"/>
+<path d="M588 376 588 509" fill="none" stroke="#e3eaee" stroke-width="1.6" stroke-dasharray="4 5"/>
+<text x="30" y="402" text-anchor="start" font-size="21" font-weight="400" fill="#1d3040" >Shoulder</text>
+<path d="M150 395 588 395" fill="none" stroke="#bdcad1" stroke-width="2" />
+<circle cx="170" cy="395" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="208" cy="395" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="246" cy="395" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="284" cy="395" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="322" cy="395" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="360" cy="395" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="398" cy="395" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="436" cy="395" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="474" cy="395" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="512" cy="395" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="550" cy="395" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="588" cy="395" r="8" fill="#165fa8" stroke="none" stroke-width="1" />
+<circle cx="208" cy="395" r="11" fill="none" stroke="#ae461b" stroke-width="2.8" />
+<text x="30" y="449" text-anchor="start" font-size="21" font-weight="400" fill="#1d3040" >Elbow</text>
+<path d="M150 442 398 442" fill="none" stroke="#bdcad1" stroke-width="2" />
+<circle cx="170" cy="442" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="208" cy="442" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="246" cy="442" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="284" cy="442" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="322" cy="442" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="360" cy="442" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="398" cy="442" r="8" fill="#165fa8" stroke="none" stroke-width="1" />
+<circle cx="208" cy="442" r="11" fill="none" stroke="#ae461b" stroke-width="2.8" />
+<text x="30" y="496" text-anchor="start" font-size="21" font-weight="400" fill="#1d3040" >Wrist</text>
+<path d="M150 489 208 489" fill="none" stroke="#bdcad1" stroke-width="2" />
+<circle cx="170" cy="489" r="3.5" fill="#536572" stroke="none" stroke-width="1" />
+<circle cx="208" cy="489" r="8" fill="#165fa8" stroke="none" stroke-width="1" />
+<circle cx="208" cy="489" r="11" fill="none" stroke="#ae461b" stroke-width="2.8" />
+<circle cx="91" cy="546" r="8" fill="#165fa8" stroke="none" stroke-width="1" />
+<text x="111" y="553" text-anchor="start" font-size="21" font-weight="400" fill="#165fa8" >Newest reading</text>
+<circle cx="343" cy="546" r="11" fill="none" stroke="#ae461b" stroke-width="2.8" />
+<text x="365" y="553" text-anchor="start" font-size="21" font-weight="400" fill="#ae461b" >Latest shared time</text>
+</svg>

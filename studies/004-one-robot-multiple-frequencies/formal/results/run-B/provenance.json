@@ -1,0 +1,23 @@
+{
+ "commit": "89e89604ab24530154ee8b26beafa55f392397bb",
+ "tree_clean_at_start": true,
+ "protocol_sha256": "00c429ad2a1ce8c18a81174367f1da038bf0ba5aa834fd99e4857b7ee0f534cb",
+ "predictions_sha256": "c9e17ed779b9c4aab49d9747e9e98221c52f9152bfbe3e203cd71be792dce243",
+ "config_sha256": "a98ba566a77c5227ab828ebb17f9e2df89fd351fc8286330f1508680aec151eb",
+ "inputs": {
+  "model_revision": "3abca2e302625cec9429c49806121ea2855cef81",
+  "model_sha256_file": "b7ee235704812008d017f0a512e11a7f4a15e0da9e72e4e5f93ce87bce4f80ea"
+ },
+ "python": "3.10.12",
+ "machine": "aarch64",
+ "system": "Linux",
+ "mujoco": "3.17.0",
+ "numpy": "2.2.6",
+ "argv": [
+  "formal/run_formal.py",
+  "--out",
+  "[path removed]/run-B"
+ ],
+ "out": "[path removed]/run-B",
+ "runtime_s": 31.4
+}

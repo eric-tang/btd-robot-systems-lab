@@ -1,0 +1,105 @@
+{
+ "label": "feasibility of the baseline before the formal freeze; no condition compared",
+ "model_checksum_problems": [],
+ "baseline_trace_sha256": "3d17c73808335e8132033732e2381afb905cf49bbc56ebad7bd98df675f6ac3e",
+ "repeat_trace_sha256": "3d17c73808335e8132033732e2381afb905cf49bbc56ebad7bd98df675f6ac3e",
+ "repeat_bitwise_equal": true,
+ "equals_pilot_baseline": true,
+ "stop": null,
+ "contact_ticks": 0,
+ "force_saturated_ticks": 0,
+ "ctrl_clipped_ticks": 0,
+ "locked_joint_max_dev_urad": 1.717810944601439,
+ "tracking_err_max_mrad": 4.953474829312632,
+ "active_joint_range_margin_min_rad": 0.19475256363873816,
+ "frames": {
+  "exposed": 360,
+  "last_index": 359,
+  "last_exposure_ms": 11966.666666666666,
+  "last_delivery_tick_ms": 11987.0,
+  "delivered_in_run": 360,
+  "delivered_in_run_irregular": 360,
+  "valid": 360,
+  "invalid": [],
+  "pilot_enumeration_count": 359,
+  "frame_359": {
+   "segment": "end",
+   "valid": true,
+   "pixel": [
+    324.4061873482374,
+    239.72494185841506
+   ]
+  },
+  "pixel_margin_min": 21.723286895375168,
+  "pixel_margin_min_frame": 153,
+  "pixel_margin_min_segment": "wrist-dominant",
+  "linear_vs_hermite_camera_max_m": 1.505597450602595e-07
+ },
+ "irregular_delay_phases_that_change_the_selected_frame_ms": [
+  16,
+  17,
+  18,
+  19,
+  87,
+  88,
+  89,
+  90
+ ],
+ "segments": [
+  [
+   "warmup",
+   0,
+   1000
+  ],
+  [
+   "rest",
+   1000,
+   1500
+  ],
+  [
+   "single-elbow",
+   1500,
+   3000
+  ],
+  [
+   "shoulder-dominant",
+   3000,
+   4500
+  ],
+  [
+   "wrist-dominant",
+   4500,
+   6000
+  ],
+  [
+   "target-centred",
+   6000,
+   7500
+  ],
+  [
+   "matched-A",
+   7500,
+   9000
+  ],
+  [
+   "reorient-to-B",
+   9000,
+   9600
+  ],
+  [
+   "matched-B",
+   9600,
+   11100
+  ],
+  [
+   "reorient-home",
+   11100,
+   11700
+  ],
+  [
+   "end",
+   11700,
+   12000
+  ]
+ ]
+}

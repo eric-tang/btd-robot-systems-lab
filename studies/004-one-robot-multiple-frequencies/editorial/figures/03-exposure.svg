@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="368" viewBox="0 0 660 368" role="img" aria-labelledby="fig3t fig3d" font-family="Arial, Liberation Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="fig3t">Two questions, one joint history</title><desc id="fig3d">At the 7,800 ms check, the newest delivered frame was exposed 33⅓ ms earlier. The next picture arrives at 7,820 ms. Locate the mark at exposure and the tip now.</desc>
+<rect x="0" y="0" width="660" height="368" rx="0" fill="#ffffff" stroke="none" stroke-width="1" />
+<rect x="391" y="75" width="245" height="244" rx="3" fill="#f3f6f8" stroke="none" stroke-width="1" />
+<text x="81" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#165fa8" >7,766⅔</text>
+<text x="391" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#ae461b" >7,800</text>
+<text x="577" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#1d3040" >7,820</text>
+<text x="81" y="66" text-anchor="middle" font-size="19" font-weight="400" fill="#165fa8" >Exposure</text>
+<text x="391" y="66" text-anchor="middle" font-size="19" font-weight="700" fill="#ae461b" >Now</text>
+<text x="577" y="66" text-anchor="middle" font-size="19" font-weight="400" fill="#455c6c" >Arrival</text>
+<path d="M81 78 81 315" fill="none" stroke="#165fa8" stroke-width="1.7" stroke-dasharray="4 5"/>
+<path d="M391 78 391 315" fill="none" stroke="#ae461b" stroke-width="1.7" stroke-dasharray="4 5"/>
+<path d="M577 78 577 272" fill="none" stroke="#bdcad1" stroke-width="1.65" stroke-dasharray="4 5"/>
+<text x="174" y="114" text-anchor="middle" font-size="21" font-weight="700" fill="#1d3040" >Frame 233</text>
+<path d="M81 135 261 135" fill="none" stroke="#165fa8" stroke-width="3" />
+<g transform="translate(263 135) rotate(0)" >
+<path d="M0 0 L-13.049999999999999 -6.209999999999999 L-13.049999999999999 6.209999999999999 Z" fill="#165fa8" stroke="#165fa8" stroke-width="1" />
+</g>
+<circle cx="81" cy="135" r="6.5" fill="#165fa8" stroke="none" stroke-width="1" />
+<circle cx="267" cy="135" r="5" fill="#ffffff" stroke="#165fa8" stroke-width="2.3" />
+<text x="162" y="166" text-anchor="middle" font-size="20" font-weight="400" fill="#165fa8" >20 ms</text>
+<text x="484" y="201" text-anchor="middle" font-size="21" font-weight="700" fill="#1d3040" >Frame 234</text>
+<path d="M391 222 571 222" fill="none" stroke="#455c6c" stroke-width="3" />
+<g transform="translate(573 222) rotate(0)" >
+<path d="M0 0 L-13.049999999999999 -6.209999999999999 L-13.049999999999999 6.209999999999999 Z" fill="#455c6c" stroke="#455c6c" stroke-width="1" />
+</g>
+<circle cx="391" cy="222" r="6.5" fill="#455c6c" stroke="none" stroke-width="1" />
+<circle cx="577" cy="222" r="5" fill="#ffffff" stroke="#455c6c" stroke-width="2.3" />
+<text x="472" y="253" text-anchor="middle" font-size="20" font-weight="400" fill="#455c6c" >20 ms</text>
+<text x="482" y="136" text-anchor="middle" font-size="20" font-weight="400" fill="#455c6c" >Future</text>
+<text x="267" y="165" text-anchor="middle" font-size="18" font-weight="400" fill="#455c6c" >Arrives</text>
+<path d="M82 222 382 222" fill="none" stroke="#165fa8" stroke-width="1.6" />
+<g transform="translate(82 222) rotate(180)" >
+<path d="M0 0 L-10.15 -4.83 L-10.15 4.83 Z" fill="#165fa8" stroke="#165fa8" stroke-width="1" />
+</g>
+<g transform="translate(382 222) rotate(0)" >
+<path d="M0 0 L-10.15 -4.83 L-10.15 4.83 Z" fill="#165fa8" stroke="#165fa8" stroke-width="1" />
+</g>
+<text x="236" y="204" text-anchor="middle" font-size="20" font-weight="400" fill="#165fa8" >Image age</text>
+<text x="236" y="253" text-anchor="middle" font-size="23" font-weight="700" fill="#165fa8" >33⅓ ms</text>
+<path d="M32 292 628 292" fill="none" stroke="#455c6c" stroke-width="1.8" />
+<path d="M37.6 288 37.6 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M46.9 288 46.9 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M56.2 288 56.2 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M65.5 284 65.5 300" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M74.8 288 74.8 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M84.1 288 84.1 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M93.4 288 93.4 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M102.7 288 102.7 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M112 284 112 300" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M121.3 288 121.3 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M130.6 288 130.6 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M139.9 288 139.9 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M149.2 288 149.2 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M158.5 284 158.5 300" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M167.8 288 167.8 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M177.1 288 177.1 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M186.4 288 186.4 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M195.7 288 195.7 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M205 284 205 300" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M214.3 288 214.3 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M223.6 288 223.6 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M232.9 288 232.9 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M242.2 288 242.2 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M251.5 284 251.5 300" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M260.8 288 260.8 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M270.1 288 270.1 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M279.4 288 279.4 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M288.7 288 288.7 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M298 284 298 300" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M307.3 288 307.3 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M316.6 288 316.6 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M325.9 288 325.9 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M335.2 288 335.2 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M344.5 284 344.5 300" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M353.8 288 353.8 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M363.1 288 363.1 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M372.4 288 372.4 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M381.7 288 381.7 296" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M391 284 391 300" fill="none" stroke="#455c6c" stroke-width="1.5" />
+<path d="M400.3 288 400.3 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M409.6 288 409.6 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M418.9 288 418.9 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M428.2 288 428.2 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M437.5 284 437.5 300" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M446.8 288 446.8 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M456.1 288 456.1 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M465.4 288 465.4 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M474.7 288 474.7 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M484 284 484 300" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M493.3 288 493.3 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M502.6 288 502.6 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M511.9 288 511.9 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M521.2 288 521.2 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M530.5 284 530.5 300" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M539.8 288 539.8 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M549.1 288 549.1 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M558.4 288 558.4 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M567.7 288 567.7 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M577 284 577 300" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M586.3 288 586.3 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M595.6 288 595.6 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M604.9 288 604.9 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M614.2 288 614.2 296" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<path d="M623.5 284 623.5 300" fill="none" stroke="#bdcad1" stroke-width="1.5" />
+<circle cx="81" cy="292" r="8" fill="#165fa8" stroke="#ffffff" stroke-width="2" />
+<text x="81" y="342" text-anchor="middle" font-size="24" font-weight="700" fill="#165fa8" >Mark</text>
+<circle cx="391" cy="292" r="8" fill="#ae461b" stroke="#ffffff" stroke-width="2" />
+<text x="391" y="342" text-anchor="middle" font-size="24" font-weight="700" fill="#ae461b" >Tip</text>
+<text x="624" y="342" text-anchor="end" font-size="19" font-weight="400" fill="#455c6c" >Time (ms)</text>
+</svg>

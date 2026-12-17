@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="421" viewBox="0 0 660 421" role="img" aria-labelledby="fig2t fig2d" font-family="Arial, Liberation Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="fig2t">One picture, two directions of tilt</title><desc id="fig2d">Relative to the true sightline, a fresh shoulder and delayed wrist move the ray back toward the mark. With the delays reversed the tilt increases the miss. Blue and orange distances are 1.35 and 7.35 mm.</desc>
+<rect x="0" y="0" width="660" height="421" rx="0" fill="#ffffff" stroke="none" stroke-width="1" />
+<path d="M330 25 330 338" fill="none" stroke="#e3eaee" stroke-width="1.8" />
+<text x="165" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#1d3040" >Shoulder fresh</text>
+<text x="165" y="68" text-anchor="middle" font-size="20" font-weight="400" fill="#455c6c" >Wrist 10 ms late</text>
+<path d="M263 102 263 258" fill="none" stroke="#bdcad1" stroke-width="1.65" stroke-dasharray="3 6"/>
+<text x="263" y="95" text-anchor="middle" font-size="19" font-weight="400" fill="#455c6c" >Mark</text>
+<path d="M33 258 297 258" fill="none" stroke="#455c6c" stroke-width="2" />
+<path d="M44 259 38 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M57 259 51 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M70 259 64 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M83 259 77 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M96 259 90 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M109 259 103 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M122 259 116 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M135 259 129 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M148 259 142 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M161 259 155 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M174 259 168 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M187 259 181 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M200 259 194 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M213 259 207 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M226 259 220 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M239 259 233 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M252 259 246 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M265 259 259 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M278 259 272 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M291 259 285 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M154.169 111.731 154.169 258" fill="none" stroke="#455c6c" stroke-width="2.2" stroke-dasharray="6 6"/>
+<circle cx="154.169" cy="258" r="4" fill="#ffffff" stroke="#455c6c" stroke-width="2" />
+<g transform="" class="tilt">
+<path d="M154.169 104.731 227.788 258" fill="none" stroke="#165fa8" stroke-width="3.5" />
+<g transform="translate(202.758 205.889) rotate(64.344)" >
+<path d="M0 0 L-14.5 -6.8999999999999995 L-14.5 6.8999999999999995 Z" fill="#165fa8" stroke="#165fa8" stroke-width="1" />
+</g>
+<circle cx="227.788" cy="258" r="6" fill="#165fa8" stroke="none" stroke-width="1" />
+</g>
+<g transform="translate(154.169 100.731) rotate(0) scale(0.84)" >
+<rect x="-21" y="-16" width="42" height="25" rx="4" fill="#ffffff" stroke="#1d3040" stroke-width="2.4" />
+<rect x="-13" y="9" width="26" height="6" rx="1" fill="#1d3040" stroke="none" stroke-width="1" />
+<rect x="-10" y="15" width="20" height="5" rx="1" fill="#ffffff" stroke="#1d3040" stroke-width="2" />
+<rect x="-16" y="-11" width="19" height="5" rx="1" fill="#e3eaee" stroke="none" stroke-width="1" />
+<circle cx="12" cy="-7" r="2.4" fill="#1d3040" stroke="none" stroke-width="1" />
+<path d="M-13 -1 -13 3" fill="none" stroke="#1d3040" stroke-width="1.4" />
+<path d="M-7 -1 -7 3" fill="none" stroke="#1d3040" stroke-width="1.4" />
+<path d="M-1 -1 -1 3" fill="none" stroke="#1d3040" stroke-width="1.4" />
+</g>
+<circle cx="263" cy="258" r="8" fill="#ffffff" stroke="#1d3040" stroke-width="2" />
+<path d="M251 258 275 258" fill="none" stroke="#1d3040" stroke-width="2" />
+<path d="M263 246 263 270" fill="none" stroke="#1d3040" stroke-width="2" />
+<g transform="" class="tilt">
+<path d="M263 273 263 301" fill="none" stroke="#455c6c" stroke-width="1.3" />
+<path d="M227.788 273 227.788 301" fill="none" stroke="#455c6c" stroke-width="1.3" />
+<path d="M227.788 291 263 291" fill="none" stroke="#165fa8" stroke-width="1.6" />
+<g transform="translate(227.788 291) rotate(180)" >
+<path d="M0 0 L-7.25 -3.4499999999999997 L-7.25 3.4499999999999997 Z" fill="#165fa8" stroke="#165fa8" stroke-width="1" />
+</g>
+<g transform="translate(263 291) rotate(0)" >
+<path d="M0 0 L-7.25 -3.4499999999999997 L-7.25 3.4499999999999997 Z" fill="#165fa8" stroke="#165fa8" stroke-width="1" />
+</g>
+<text x="165" y="331" text-anchor="middle" font-size="28" font-weight="700" fill="#165fa8" >1.35 mm</text>
+</g>
+<text x="495" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#1d3040" >Wrist fresh</text>
+<text x="495" y="68" text-anchor="middle" font-size="20" font-weight="400" fill="#455c6c" >Shoulder 10 ms late</text>
+<path d="M593 102 593 258" fill="none" stroke="#bdcad1" stroke-width="1.65" stroke-dasharray="3 6"/>
+<text x="593" y="95" text-anchor="middle" font-size="19" font-weight="400" fill="#455c6c" >Mark</text>
+<path d="M363 258 627 258" fill="none" stroke="#455c6c" stroke-width="2" />
+<path d="M374 259 368 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M387 259 381 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M400 259 394 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M413 259 407 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M426 259 420 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M439 259 433 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M452 259 446 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M465 259 459 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M478 259 472 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M491 259 485 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M504 259 498 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M517 259 511 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M530 259 524 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M543 259 537 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M556 259 550 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M569 259 563 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M582 259 576 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M595 259 589 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M608 259 602 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M621 259 615 265" fill="none" stroke="#bdcad1" stroke-width="1.1" />
+<path d="M473.579 114.422 473.579 258" fill="none" stroke="#455c6c" stroke-width="2.2" stroke-dasharray="6 6"/>
+<circle cx="473.579" cy="258" r="4" fill="#ffffff" stroke="#455c6c" stroke-width="2" />
+<g transform="" class="tilt">
+<path d="M473.579 107.422 401.859 258" fill="none" stroke="#ae461b" stroke-width="3.5" />
+<g transform="translate(426.244 206.803) rotate(115.469)" >
+<path d="M0 0 L-14.5 -6.8999999999999995 L-14.5 6.8999999999999995 Z" fill="#ae461b" stroke="#ae461b" stroke-width="1" />
+</g>
+<circle cx="401.859" cy="258" r="6" fill="#ae461b" stroke="none" stroke-width="1" />
+</g>
+<g transform="translate(473.579 103.422) rotate(0) scale(0.84)" >
+<rect x="-21" y="-16" width="42" height="25" rx="4" fill="#ffffff" stroke="#1d3040" stroke-width="2.4" />
+<rect x="-13" y="9" width="26" height="6" rx="1" fill="#1d3040" stroke="none" stroke-width="1" />
+<rect x="-10" y="15" width="20" height="5" rx="1" fill="#ffffff" stroke="#1d3040" stroke-width="2" />
+<rect x="-16" y="-11" width="19" height="5" rx="1" fill="#e3eaee" stroke="none" stroke-width="1" />
+<circle cx="12" cy="-7" r="2.4" fill="#1d3040" stroke="none" stroke-width="1" />
+<path d="M-13 -1 -13 3" fill="none" stroke="#1d3040" stroke-width="1.4" />
+<path d="M-7 -1 -7 3" fill="none" stroke="#1d3040" stroke-width="1.4" />
+<path d="M-1 -1 -1 3" fill="none" stroke="#1d3040" stroke-width="1.4" />
+</g>
+<circle cx="593" cy="258" r="8" fill="#ffffff" stroke="#1d3040" stroke-width="2" />
+<path d="M581 258 605 258" fill="none" stroke="#1d3040" stroke-width="2" />
+<path d="M593 246 593 270" fill="none" stroke="#1d3040" stroke-width="2" />
+<g transform="" class="tilt">
+<path d="M593 273 593 301" fill="none" stroke="#455c6c" stroke-width="1.3" />
+<path d="M401.859 273 401.859 301" fill="none" stroke="#455c6c" stroke-width="1.3" />
+<path d="M401.859 291 593 291" fill="none" stroke="#ae461b" stroke-width="1.6" />
+<g transform="translate(401.859 291) rotate(180)" >
+<path d="M0 0 L-7.25 -3.4499999999999997 L-7.25 3.4499999999999997 Z" fill="#ae461b" stroke="#ae461b" stroke-width="1" />
+</g>
+<g transform="translate(593 291) rotate(0)" >
+<path d="M0 0 L-7.25 -3.4499999999999997 L-7.25 3.4499999999999997 Z" fill="#ae461b" stroke="#ae461b" stroke-width="1" />
+</g>
+<text x="495" y="331" text-anchor="middle" font-size="28" font-weight="700" fill="#ae461b" >7.35 mm</text>
+</g>
+<g transform="" class="tilt">
+<path d="M64 370 108 370" fill="none" stroke="#455c6c" stroke-width="2.4" stroke-dasharray="6 6"/>
+<text x="120" y="377" text-anchor="start" font-size="21" font-weight="400" fill="#1d3040" >Position only</text>
+<path d="M326 370 369 370" fill="none" stroke="#165fa8" stroke-width="3" />
+<path d="M326 377 369 377" fill="none" stroke="#ae461b" stroke-width="3" />
+<text x="382" y="377" text-anchor="start" font-size="21" font-weight="400" fill="#1d3040" >Position and tilt</text>
+</g>
+<text x="330" y="407" text-anchor="middle" font-size="18" font-weight="400" fill="#536572" >Sideways offsets enlarged</text>
+</svg>

@@ -1,0 +1,172 @@
+{
+ "label": "companion replay of formal run A (synthetic; simulated SO-101, ideal bearings); not formal evidence",
+ "segment": "matched-A",
+ "phase_ms": 0,
+ "releases_ms": [
+  7500,
+  7600,
+  7700,
+  7800,
+  7900,
+  8000,
+  8100,
+  8200,
+  8300,
+  8400,
+  8500,
+  8600,
+  8700,
+  8800,
+  8900
+ ],
+ "epoch_ns": 1000000000000,
+ "agreement_threshold_mm": 1e-06,
+ "inputs_sha256": {
+  "baseline_trace.npy.gz": "f633a569eefb1f3740d6753d25fc1795aad4c396ef6e16ad1d770c8e290583d8",
+  "frames.csv": "782f6a073913b79a2544509fae3e8a6cda08deaed698c1bc1f6f560b5d3d7f55",
+  "releases_primary.csv": "95aa7b5d7df03b489a0522f646ac0dd3671bfae9467f90bb1a3707f137733a66"
+ },
+ "chain_sha256": "5f8ff6d0c1d7b718fdf531e24d78ac38aeb734bf3153286fba7b591b68a205aa",
+ "environment": {
+  "ros_distro": "jazzy",
+  "python": "3.14.11",
+  "numpy": "2.5.5",
+  "machine": "aarch64",
+  "packages": {
+   "ros2-tf2": "0.36.23 np2py314h36e155a_31 (robostack-jazzy)",
+   "ros-jazzy-tf2-py": "0.36.23 he8cfe8b_31 (robostack-jazzy)",
+   "ros-jazzy-tf2-ros-py": "0.36.23 he8cfe8b_31 (robostack-jazzy)",
+   "ros-jazzy-rclpy": "7.1.13 he8cfe8b_31 (robostack-jazzy)",
+   "ros-jazzy-geometry-msgs": "5.3.8 he8cfe8b_31 (robostack-jazzy)"
+  }
+ },
+ "rows": [
+  {
+   "delivery": "sync",
+   "buffer": "per-joint",
+   "query": "latest",
+   "formal_row": "sync latest",
+   "releases": 15,
+   "scored": 15,
+   "lookup_failures": 0,
+   "failures": [],
+   "stamp_lag_ms": [
+    0.0
+   ],
+   "tf2_rms_mm": 2.9636214621045704,
+   "formal_rms_mm": 2.9636214621045194,
+   "max_delta_mm": 2.777508439858666e-13,
+   "thresholded": true,
+   "agrees": true
+  },
+  {
+   "delivery": "sync",
+   "buffer": "per-joint",
+   "query": "exposure",
+   "formal_row": "sync exposure",
+   "releases": 15,
+   "scored": 15,
+   "lookup_failures": 0,
+   "failures": [],
+   "stamp_lag_ms": [
+    33.333333
+   ],
+   "tf2_rms_mm": 9.632087671200699e-05,
+   "formal_rms_mm": 9.632082469318595e-05,
+   "max_delta_mm": 5.057559926712031e-08,
+   "thresholded": true,
+   "agrees": true
+  },
+  {
+   "delivery": "mixed",
+   "buffer": "per-joint",
+   "query": "latest",
+   "formal_row": "mixed common",
+   "releases": 15,
+   "scored": 15,
+   "lookup_failures": 0,
+   "failures": [],
+   "stamp_lag_ms": [
+    10.0
+   ],
+   "tf2_rms_mm": 2.076024456132631,
+   "formal_rms_mm": 2.076024456132645,
+   "max_delta_mm": 2.8797487351884584e-13,
+   "thresholded": true,
+   "agrees": true
+  },
+  {
+   "delivery": "mixed",
+   "buffer": "per-joint",
+   "query": "exposure",
+   "formal_row": "mixed exposure",
+   "releases": 15,
+   "scored": 15,
+   "lookup_failures": 0,
+   "failures": [],
+   "stamp_lag_ms": [
+    33.333333
+   ],
+   "tf2_rms_mm": 9.632087671200699e-05,
+   "formal_rms_mm": 9.632082469318595e-05,
+   "max_delta_mm": 5.057559926712031e-08,
+   "thresholded": true,
+   "agrees": true
+  },
+  {
+   "delivery": "mixed",
+   "buffer": "composite restamped now",
+   "query": "latest",
+   "formal_row": "mixed latest",
+   "releases": 15,
+   "scored": 15,
+   "lookup_failures": 0,
+   "failures": [],
+   "stamp_lag_ms": [
+    0.0
+   ],
+   "tf2_rms_mm": 0.7954974084403598,
+   "formal_rms_mm": 0.7954974084403774,
+   "max_delta_mm": 2.252273901081595e-13,
+   "thresholded": true,
+   "agrees": true
+  },
+  {
+   "delivery": "mixed",
+   "buffer": "composite restamped now",
+   "query": "exposure",
+   "formal_row": "mixed exposure",
+   "releases": 15,
+   "scored": 15,
+   "lookup_failures": 0,
+   "failures": [],
+   "stamp_lag_ms": [
+    33.333333
+   ],
+   "tf2_rms_mm": 2.221734870792985,
+   "formal_rms_mm": 9.632082469318595e-05,
+   "max_delta_mm": 3.8874551350687008,
+   "thresholded": false,
+   "agrees": null
+  },
+  {
+   "delivery": "sync",
+   "buffer": "composite at capture",
+   "query": "exposure",
+   "formal_row": "sync exposure",
+   "releases": 15,
+   "scored": 15,
+   "lookup_failures": 0,
+   "failures": [],
+   "stamp_lag_ms": [
+    33.333333
+   ],
+   "tf2_rms_mm": 9.591281955729029e-05,
+   "formal_rms_mm": 9.632082469318595e-05,
+   "max_delta_mm": 4.276213378030546e-06,
+   "thresholded": false,
+   "agrees": null
+  }
+ ],
+ "passed": true
+}
